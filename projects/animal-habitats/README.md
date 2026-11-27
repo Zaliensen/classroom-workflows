@@ -39,4 +39,4 @@ No packages are required. Validation also covered the complete browser route, su
 
 This demonstrates Zachary Halaby's classroom workflow design: configurable interactions and explicit support-state reporting. The recovered code does not establish deployment scale, accessibility conformance, learning improvement, IEP attainment or production readiness. Preparation and the new shell were also AI-assisted. Third-party media are excluded, and a project software license has not yet been selected.
 
-See [PROVENANCE.md](PROVENANCE.md), [PRIVACY.md](PRIVACY.md) and [LICENSE_STATUS.md](LICENSE_STATUS.md). Nothing has been published by this preparation step.
+See [PROVENANCE.md](PROVENANCE.md), [PRIVACY.md](PRIVACY.md) and [LICENSE_STATUS.md](LICENSE_STATUS.md). The reviewed demonstration is published; original archives and private audit material remain excluded.

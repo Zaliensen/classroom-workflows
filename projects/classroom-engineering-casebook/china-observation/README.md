@@ -16,9 +16,9 @@ Latest matching Sent attachment observed in the dated project search: `china_obs
 | `tapDragChoice / tapDropZone` | Provide a tap-based route through the placement interaction. |
 | `getCurrentTurn / renderQuizScreen` | Select the current turn and render its activity separately. |
 
-## Why this is useful in the portfolio
+## Implementation decisions
 
-Explain the classroom task, the response or pacing constraint, and the code decision that changes the experience. Point to the functions above rather than claiming a framework or platform that the project does not use. The evidence supports a discussion of user-focused implementation and state management; it does not establish adoption metrics or learning gains.
+Question preparation and response entry are separate parts of the workflow. `buildQuestionDeck` fills the requested deck length from the question bank while skipping an immediate repeat. For placement tasks, `tapDragChoice` stores the selected text and `tapDropZone` passes it to the response handler. This provides a select-then-place route alongside dragging, without changing the answer check.
 
 ## Included and excluded
 

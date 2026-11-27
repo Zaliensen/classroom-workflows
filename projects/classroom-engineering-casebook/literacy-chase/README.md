@@ -16,9 +16,9 @@ Latest matching Sent attachment observed in the dated project search: `tom_jerry
 | `renderChunkBuilder / renderWordBuilder` | Break written responses into selectable construction steps. |
 | `renderAllPages / exportData` | Generate artifacts from session work in the original application. |
 
-## Why this is useful in the portfolio
+## Implementation decisions
 
-Explain the classroom task, the response or pacing constraint, and the code decision that changes the experience. Point to the functions above rather than claiming a framework or platform that the project does not use. The evidence supports a discussion of user-focused implementation and state management; it does not establish adoption metrics or learning gains.
+`pickMode` uses a configured activity pool, rotates it by stop and participant indexes, and tries to avoid the previously selected format. The response renderer can therefore switch between choices, sentence frames, construction steps and open text without replacing the surrounding turn workflow. The retained selector isolates this routing decision from the original page generation, signatures and exports.
 
 ## Included and excluded
 

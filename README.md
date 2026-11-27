@@ -4,7 +4,15 @@ I design classroom software around the way students participate and the decision
 
 **Creator and classroom workflow designer: Zachary Halaby.** Developed and iterated with AI coding assistance. My portfolio emphasizes the classroom needs, interaction choices, adaptations and iteration behind the tools. See each project for retained source, reconstruction details and validation.
 
-## Start here
+## Review the work in five minutes
+
+1. Read the [workflow case brief](CASE_STUDY.md): the user decision, data definitions, tradeoffs, verification and proposed rollout.
+2. [Try the evidence demonstration](https://zaliensen.github.io/demos/lesson-evidence-workflow/index.html): compare a retry, an access adaptation and an answer cue.
+3. Inspect [World Food Truck](projects/world-food-truck/README.md) for a contrasting guided workflow and [the full portfolio](https://zaliensen.github.io/) for the synthetic reporting example.
+
+The collection demonstrates workflow design, data interpretation and technical investigation. Its public examples do not claim production deployments or measured classroom outcomes.
+
+## Selected implementations
 
 - [Lesson Evidence Workflow](projects/lesson-evidence-workflow/README.md): preserve first responses and distinguish access support from answer help.
 - [World Plate](projects/world-plate/README.md): follow a restaurant workflow from recipes and prices to customer service.

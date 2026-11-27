@@ -28,4 +28,4 @@ node tests/test-core.cjs
 
 Requires an existing Node.js installation, with no added packages. Tests passed for spelling order, correct-option availability, unique distractors, used-item exclusion, sentence-based choices and an invalid-position guard. All fixture words and sequences are invented. The full rendering, audio, drag handling, timing and accessibility of the original were not executed or validated.
 
-This reference illustrates how a classroom task changes state after a response and how different response modes can share task rules. No adoption or educational-effectiveness claim is made. Original media are excluded; a software license for the selected code has not yet been chosen. No publication or upload is part of this package.
+This reference illustrates how a classroom task changes state after a response and how different response modes can share task rules. No adoption or educational-effectiveness claim is made. Original media are excluded; a software license for the selected code has not yet been chosen. The published package contains selected code references and documentation only.

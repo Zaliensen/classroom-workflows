@@ -16,9 +16,9 @@ Latest matching Sent attachment observed in the dated project search: `humpty_la
 | `renderEditSentence / renderSequence` | Provide editing and ordering activities. |
 | `renderStudentPage / renderAllPages` | Build a final page from the original session state. |
 
-## Why this is useful in the portfolio
+## Implementation decisions
 
-Explain the classroom task, the response or pacing constraint, and the code decision that changes the experience. Point to the functions above rather than claiming a framework or platform that the project does not use. The evidence supports a discussion of user-focused implementation and state management; it does not establish adoption metrics or learning gains.
+Here the activity pool comes from the current stop and configured level. `pickMode` rotates that pool using the participant and stop indexes, then selects a mode different from the previous one when available. Keeping activity banks in the stop configuration lets this branch vary its editing and sequencing tasks while sharing turn, feedback and page-rendering functions with Literacy Chase.
 
 ## Included and excluded
 

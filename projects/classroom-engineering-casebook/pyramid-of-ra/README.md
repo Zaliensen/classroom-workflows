@@ -16,9 +16,9 @@ Latest matching Sent attachment observed in the dated project search: `Pyramid_o
 | `useQuestionSupport` | Provides highlighting, word banks, elimination and hints; increments a support-use counter. |
 | `saveGame / repairState` | Separate persistence and state repair from the map renderer. |
 
-## Why this is useful in the portfolio
+## Implementation decisions
 
-Explain the classroom task, the response or pacing constraint, and the code decision that changes the experience. Point to the functions above rather than claiming a framework or platform that the project does not use. The evidence supports a discussion of user-focused implementation and state management; it does not establish adoption metrics or learning gains.
+`findPath` searches four-direction neighbors with a queue and visited set, then reconstructs the route through predecessor entries. Before searching, a blocked destination is replaced by an adjacent walkable tile when one is available. The function returns an empty route when the chosen destination cannot be reached. Keeping this calculation separate from rendering makes map movement inspectable with small synthetic grids.
 
 ## Included and excluded
 

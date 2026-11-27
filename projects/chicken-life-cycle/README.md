@@ -34,7 +34,7 @@ Use Tab / Shift+Tab to move through controls, Enter or Space to activate buttons
 
 `node test_lesson.cjs` checks 144 combinations (eight stages × six activities × three choice settings), including incorrect responses, explicit placement, completion locks, invalid inputs and fresh state. JavaScript syntax and public-file privacy checks are recorded in `verification.json`. These checks establish the tested behavior of the reconstruction only. They do not validate educational effectiveness, clinical suitability, legal compliance, accessibility conformance, or the recovered application's behavior.
 
-This package contains no real learner records and provides no individual reporting or scoring system. The public reconstruction has not been field-tested. The original remains in private quarantine; private audit inventories are excluded from this repository. Creator attribution is based on Zachary Halaby's confirmation; it does not claim sole manual coding or verified classroom outcomes. No network publication has occurred as part of preparing this package.
+This package contains no real learner records and provides no individual reporting or scoring system. The public reconstruction has not been field-tested. The original remains in private quarantine; private audit inventories are excluded from this repository. Creator attribution is based on Zachary Halaby's confirmation; it does not claim sole manual coding or verified classroom outcomes. Only the reviewed reconstruction and its documentation are published.
 
 ## Files
 

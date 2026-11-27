@@ -38,7 +38,7 @@ Run `node test_game.cjs` to check the public code in a simulated DOM/timer envir
 
 All characters, preset labels, choices and completion stars are demonstration content; there are no individual learner records or saved reports. Creator attribution is based on the user's confirmation and does not claim sole manual coding. No educational effectiveness, deployment, legal certification or accessibility certification is asserted.
 
-Food and cultural descriptions are inherited, simplified activity content and have not received a subject-matter review. They are not cooking instructions. Original archives remain unchanged. No external publication occurred in preparing this package, and no license for the recovered source is asserted.
+Food and cultural descriptions are inherited, simplified activity content and have not received a subject-matter review. They are not cooking instructions. Original archives remain unchanged. The reviewed demonstration is publicly available; no license for the recovered source is asserted.
 
 ## Files
 

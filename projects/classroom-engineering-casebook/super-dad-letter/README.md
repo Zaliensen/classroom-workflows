@@ -16,9 +16,9 @@ Latest matching Sent attachment observed in the dated project search: `super_dad
 | `chunkSentence` | Splits a sentence into two manageable text chunks for the activity. |
 | `renderLetterPreview / renderFinalLetter` | Separate preview and final letter rendering. |
 
-## Why this is useful in the portfolio
+## Implementation decisions
 
-Explain the classroom task, the response or pacing constraint, and the code decision that changes the experience. Point to the functions above rather than claiming a framework or platform that the project does not use. The evidence supports a discussion of user-focused implementation and state management; it does not establish adoption metrics or learning gains.
+`activityMode` selects from a configured list using the stop and participant indexes, so the letter-writing sequence can reuse different response formats. `chunkSentence` supplies a smaller construction step by dividing text into two parts. These helpers determine how the response is assembled; the separate preview and final-letter renderers determine how the resulting work is presented.
 
 ## Included and excluded
 

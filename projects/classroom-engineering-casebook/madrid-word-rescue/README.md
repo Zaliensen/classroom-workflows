@@ -16,9 +16,9 @@ Latest matching Sent attachment observed in the dated project search: `Madrid_Wi
 | `checkDialogueChoice` | Locks answer controls, shows an explanation, and provides either an explicit retry or a button to build the passage. |
 | `startMiniGame / gameLoop` | Separate activity setup from ongoing canvas updates. |
 
-## Why this is useful in the portfolio
+## Implementation decisions
 
-Explain the classroom task, the response or pacing constraint, and the code decision that changes the experience. Point to the functions above rather than claiming a framework or platform that the project does not use. The evidence supports a discussion of user-focused implementation and state management; it does not establish adoption metrics or learning gains.
+`dialogueDelayFor` scales the display delay with word count while imposing a 2.5-second minimum. Answer handling is a separate decision: `checkDialogueChoice` disables the choices before displaying an explanation, then offers either a retry or an explicit button to build the passage. Timing controls presentation pace; the choice and transition controls determine when the workflow moves forward.
 
 ## Included and excluded
 

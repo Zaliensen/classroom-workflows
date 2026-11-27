@@ -16,9 +16,9 @@ Latest matching Sent attachment observed in the dated project search: `riley_pre
 | `prepOptionsForStudent` | Reduces the response set to two choices for one configured level. |
 | `enableSimpleDrag / handleDropZone` | Separate input handling from response interpretation. |
 
-## Why this is useful in the portfolio
+## Implementation decisions
 
-Explain the classroom task, the response or pacing constraint, and the code decision that changes the experience. Point to the functions above rather than claiming a framework or platform that the project does not use. The evidence supports a discussion of user-focused implementation and state management; it does not establish adoption metrics or learning gains.
+`activityFor` balances two histories: the participant’s previous activity and the activity most recently assigned across the session. It first tries to avoid both, then relaxes the session-wide restriction if needed. Separately, `prepOptionsForStudent` can reduce the response set to the target preposition and one distractor. Activity variety and answer-field size are therefore distinct configuration decisions.
 
 ## Included and excluded
 

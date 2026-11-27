@@ -16,9 +16,9 @@ Latest matching Sent attachment observed in the dated project search: `japan_lit
 | `renderTrace` | Enables Finish Tracing after a drawing movement; a separate Continue button advances after completion. |
 | `renderChoices / renderDrag / renderColor` | Implement different response formats within the same activity shell. |
 
-## Why this is useful in the portfolio
+## Implementation decisions
 
-Explain the classroom task, the response or pacing constraint, and the code decision that changes the experience. Point to the functions above rather than claiming a framework or platform that the project does not use. The evidence supports a discussion of user-focused implementation and state management; it does not establish adoption metrics or learning gains.
+The tracing screen separates input, completion and progression. A drawing movement enables Finish Tracing; that button records completion and reveals Continue, which advances the activity. Clear resets the drawing and both controls. This makes progression explicit, but the completion event records participation in the drawing interaction: it does not check the shape, coverage or accuracy of the traced letters.
 
 ## Included and excluded
 

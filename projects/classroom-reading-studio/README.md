@@ -36,4 +36,4 @@ This requires only Node's standard library. Core and browser checks verify the c
 
 The project demonstrates Zachary Halaby's interface and classroom workflow design, including operational tradeoffs and separation of modeled versus unsupported responses. These source and demo checks do not establish real deployment, learning outcomes, accessibility certification or student-privacy compliance. The new preparation work is also AI-assisted. Third-party media are excluded, and a project software license has not yet been selected.
 
-[PRIVACY.md](PRIVACY.md) and [LICENSE_STATUS.md](LICENSE_STATUS.md) describe the release boundary. This package is a local review draft; it has not been uploaded.
+[PRIVACY.md](PRIVACY.md) and [LICENSE_STATUS.md](LICENSE_STATUS.md) describe the release boundary. This reviewed public demonstration excludes the original application and learner records.

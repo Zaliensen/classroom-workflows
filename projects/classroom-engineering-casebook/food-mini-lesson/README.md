@@ -16,9 +16,9 @@ Latest matching Sent attachment observed in the dated project search: `Egypt_Spa
 | `toggleIngredient / updatePlate` | Maintain a selected set and update the constructed response. |
 | `checkBuild` | Requires every expected ingredient and rejects any selected distractor before showing success. |
 
-## Why this is useful in the portfolio
+## Implementation decisions
 
-Explain the classroom task, the response or pacing constraint, and the code decision that changes the experience. Point to the functions above rather than claiming a framework or platform that the project does not use. The evidence supports a discussion of user-focused implementation and state management; it does not establish adoption metrics or learning gains.
+The construction task uses a set of selected ingredient indexes rather than a single answer. `toggleIngredient` adds or removes a choice and refreshes the plate. `checkBuild` checks both directions: every required ingredient must be selected, and every selected ingredient must belong. Selecting all options therefore cannot satisfy the task when distractors are present; feedback identifies choices to remove.
 
 ## Included and excluded
 

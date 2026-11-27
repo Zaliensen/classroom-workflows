@@ -42,7 +42,7 @@ Run `node test_game.cjs` for scoped behavioral checks of the public game code. T
 
 The source audit covered data declarations, external IO/storage/evaluation surfaces, free-text inputs, the asset resolver, keyboard handlers and the tested lesson/service/economy workflows. It was not a line-by-line certification of the entire recovered application. The original archive remains unchanged in private quarantine and was not run before audit.
 
-The food descriptions and cultural setting text are inherited, simplified game content and have not received a subject-matter review. The game is not cooking instruction or an economic model. No field test, legal certification, accessibility certification, production deployment or external publication is claimed. No license for the recovered code or excluded assets is asserted by this preparation.
+The food descriptions and cultural setting text are inherited, simplified game content and have not received a subject-matter review. The game is not cooking instruction or an economic model. No field test, legal certification, accessibility certification or production deployment is claimed. The reviewed demonstration is publicly available. No license for the recovered code or excluded assets is asserted by this preparation.
 
 ## Files
 

@@ -16,9 +16,9 @@ Latest matching Sent attachment observed in the dated project search: `START_Mad
 | `answerQuiz` | Prevents repeated scoring after the quiz is marked answered; incorrect answers disable choices and expose a hint. |
 | `renderUpgradeRack / awardUpgrade` | Connect quiz progression to visible upgrades. |
 
-## Why this is useful in the portfolio
+## Implementation decisions
 
-Explain the classroom task, the response or pacing constraint, and the code decision that changes the experience. Point to the functions above rather than claiming a framework or platform that the project does not use. The evidence supports a discussion of user-focused implementation and state management; it does not establish adoption metrics or learning gains.
+`answerQuiz` checks a completion flag before changing the score. A correct answer awards an upgrade and enables progression; an incorrect answer disables that choice and reveals a hint. If only one option remains, the source marks it correct and awards a smaller reward. The distinction matters when interpreting game state: reaching the next stage can follow elimination as well as an initially correct choice.
 
 ## Included and excluded
 

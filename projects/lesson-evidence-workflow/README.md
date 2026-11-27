@@ -44,8 +44,8 @@ Seven Node tests cover confirmation, access-versus-answer help, first-versus-eve
 
 The retained classifier is a prototype rule, not a validated measure of learning, disability or mastery. The original full apps contain richer reporting and policy assumptions that were not adopted here. This demo makes no decisions about actual learners and reports no learning gains, adoption metrics or classroom effectiveness.
 
-## Portfolio and repository recommendation
+## Relationship to the collection
 
-Use this as a subdirectory or shared-core case study in a consolidated classroom-tools repository after review. Creating another repository for each lesson would hide the shared engineering work. Animal Habitats/Chicken and the earlier React Story App should remain separately identified until their source and runtime differences are reviewed; related instructional goals do not prove interchangeable code.
+This shared-core case study is part of the consolidated classroom-workflows repository. Related lessons are grouped so their shared implementation is visible. Animal Habitats/Chicken and the earlier React Story App should remain separately identified until their source and runtime differences are reviewed; related instructional goals do not prove interchangeable code.
 
-Zachary Halaby has confirmed ownership of the classroom projects and their workflow design. Development and this reduced demonstration were AI-assisted; that credit does not claim sole manual coding or measured classroom outcomes. A project software license remains to be selected. Third-party lesson media are separate from project ownership and remain excluded. Keep the complete original applications in private quarantine. No original archive was modified and no remote push was made.
+Zachary Halaby has confirmed ownership of the classroom projects and their workflow design. Development and this reduced demonstration were AI-assisted; that credit does not claim sole manual coding or measured classroom outcomes. A project software license remains to be selected. Third-party lesson media are separate from project ownership and remain excluded. Keep the complete original applications in private quarantine. Original archives remain unchanged and private. This reviewed demonstration and its documentation are published in the classroom-workflows collection.
