@@ -1,0 +1,528 @@
+.cartoon-theater {
+  position: relative;
+  width: min(92vw, 760px);
+  min-height: 360px;
+  overflow: hidden;
+  border: 4px solid #20314b;
+  border-radius: 22px;
+  background: #cde8ff;
+  box-shadow: 0 18px 0 rgba(32, 49, 75, 0.12), 0 22px 42px rgba(32, 49, 75, 0.22);
+  color: #20314b;
+}
+
+.cartoon-theater--compact {
+  width: min(46vw, 360px);
+  min-height: 190px;
+  border-width: 3px;
+  border-radius: 16px;
+}
+
+.cartoon-theater__background,
+.cartoon-theater__stage,
+.cartoon-theater__frame,
+.cartoon-camera {
+  position: absolute;
+  inset: 0;
+}
+
+.cartoon-theater__background svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.cartoon-bg-ambient--stars {
+  animation: cartoonBgTwinkle 2.8s ease-in-out infinite;
+}
+
+.cartoon-bg-ambient--music {
+  animation: cartoonBgFloat 3.2s ease-in-out infinite;
+  transform-origin: 50% 50%;
+}
+
+.cartoon-bg-ambient--steam {
+  animation: cartoonBgSteam 3.8s ease-in-out infinite;
+}
+
+.cartoon-bg-ambient--lights {
+  animation: cartoonBgGlow 2.4s ease-in-out infinite;
+}
+
+.cartoon-theater__stage {
+  z-index: 2;
+}
+
+.cartoon-theater__frame {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.cartoon-theater__frame--active,
+.cartoon-theater--still .cartoon-theater__frame,
+.cartoon-theater--compact .cartoon-theater__frame {
+  opacity: 1;
+}
+
+.cartoon-theater--animate .cartoon-theater__frame {
+  animation: none;
+}
+
+.cartoon-theater--animate .cartoon-theater__frame--active {
+  animation: cartoonTheaterFramePop var(--frame-duration) ease both;
+}
+
+.cartoon-camera {
+  transform-origin: 50% 68%;
+  transition: transform 220ms ease;
+}
+
+.cartoon-camera--wide { transform: scale(1); }
+.cartoon-camera--medium { transform: scale(1.08) translateY(-1%); }
+.cartoon-camera--propFocus { transform: scale(1.2) translate(-4%, -3%); }
+.cartoon-camera--reaction { transform: scale(1.15) translateY(-2%); }
+.cartoon-camera--payoff { transform: scale(1.06) translateY(-1%); }
+
+.cartoon-theater__student-slot,
+.cartoon-theater__helper-slot,
+.cartoon-theater__companion-slot,
+.cartoon-theater__prop-slot {
+  position: absolute;
+  bottom: 20px;
+  transform-origin: 50% 100%;
+}
+
+.cartoon-theater__student-slot {
+  left: var(--student-x, 22%);
+  width: 150px;
+  z-index: 4;
+}
+
+.cartoon-theater__helper-slot {
+  left: var(--helper-x, 70%);
+  width: 145px;
+  z-index: 3;
+  transform: translateX(-50%);
+}
+
+.cartoon-theater__companion-slot {
+  right: 34%;
+  width: 112px;
+  bottom: 28px;
+  z-index: 2;
+}
+
+.cartoon-theater__prop-slot {
+  left: var(--prop-x, 47%);
+  width: 138px;
+  bottom: 32px;
+  z-index: 3;
+  transform: scale(var(--prop-scale, 1));
+}
+
+.cartoon-theater__secondary-prop {
+  position: absolute;
+  left: -58px;
+  bottom: 0;
+  width: 86px;
+  transform: scale(0.82) rotate(-5deg);
+  transform-origin: 50% 100%;
+}
+
+.cartoon-theater--compact .cartoon-theater__student-slot {
+  left: 15%;
+  width: 86px;
+}
+
+.cartoon-theater--compact .cartoon-theater__helper-slot {
+  right: 12%;
+  width: 82px;
+}
+
+.cartoon-theater--compact .cartoon-theater__prop-slot {
+  left: 46%;
+  width: 78px;
+  bottom: 22px;
+}
+
+.cartoon-theater--compact .cartoon-theater__companion-slot {
+  width: 70px;
+  right: 34%;
+}
+
+.cartoon-actor,
+.cartoon-companion,
+.cartoon-theater-prop {
+  display: grid;
+  justify-items: center;
+  gap: 3px;
+}
+
+.cartoon-actor__svg,
+.cartoon-companion svg,
+.cartoon-theater-prop svg {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.cartoon-actor__label,
+.cartoon-theater-prop span {
+  max-width: 130px;
+  padding: 3px 8px;
+  border: 2px solid #20314b;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.9);
+  font-size: 11px;
+  font-weight: 900;
+  text-align: center;
+  line-height: 1.05;
+}
+
+.cartoon-theater--compact .cartoon-actor__label,
+.cartoon-theater--compact .cartoon-theater-prop span {
+  display: none;
+}
+
+.cartoon-actor--mirror .cartoon-actor__svg {
+  transform: scaleX(-1);
+}
+
+.cartoon-actor--search,
+.cartoon-actor--searchLeft,
+.cartoon-actor--searchRight,
+.cartoon-actor--lookAround,
+.cartoon-actor--walk,
+.cartoon-actor--lookUp,
+.cartoon-actor--pointUp,
+.cartoon-actor--count {
+  animation: cartoonActorWalk 700ms ease-in-out both;
+}
+
+.cartoon-actor--fix,
+.cartoon-actor--fixLow,
+.cartoon-actor--fixHigh,
+.cartoon-actor--kneelFix,
+.cartoon-actor--clean,
+.cartoon-actor--build,
+.cartoon-actor--wrapGift,
+.cartoon-actor--wrapLeft,
+.cartoon-actor--wrapRight,
+.cartoon-actor--placeObject,
+.cartoon-actor--crouchReach {
+  animation: cartoonActorWork 650ms ease-in-out both;
+}
+
+.cartoon-actor--give,
+.cartoon-actor--feed,
+.cartoon-actor--reach,
+.cartoon-actor--holdObject,
+.cartoon-actor--presentObject,
+.cartoon-actor--open {
+  animation: cartoonActorReach 650ms ease-in-out both;
+}
+
+.cartoon-actor--celebrate,
+.cartoon-actor--proud,
+.cartoon-actor--happy,
+.cartoon-actor--dance,
+.cartoon-actor--score {
+  animation: cartoonActorCelebrate 650ms ease-in-out both;
+}
+
+.cartoon-actor--pull,
+.cartoon-actor--push,
+.cartoon-actor--shield,
+.cartoon-actor--worried,
+.cartoon-actor--thinking {
+  animation: cartoonActorStrong 650ms ease-in-out both;
+}
+
+.cartoon-actor--lookUp .cartoon-actor__head,
+.cartoon-actor--pointUp .cartoon-actor__head,
+.cartoon-actor--count .cartoon-actor__head,
+.cartoon-actor--countOne .cartoon-actor__head,
+.cartoon-actor--countTwo .cartoon-actor__head,
+.cartoon-actor--countThree .cartoon-actor__head {
+  transform: translateY(-5px) rotate(-10deg);
+  transform-origin: 66px 54px;
+}
+
+.cartoon-actor--worried .cartoon-actor__head,
+.cartoon-actor--thinking .cartoon-actor__head,
+.cartoon-actor--think .cartoon-actor__head {
+  transform: rotate(9deg);
+  transform-origin: 66px 54px;
+}
+
+.cartoon-theater-prop--missing,
+.cartoon-theater-prop--hidden {
+  opacity: 0.38;
+  transform: scale(0.92);
+}
+
+.cartoon-theater-prop--found,
+.cartoon-theater-prop--fixed,
+.cartoon-theater-prop--open,
+.cartoon-theater-prop--clean,
+.cartoon-theater-prop--clear,
+.cartoon-theater-prop--scored,
+.cartoon-theater-prop--flying,
+.cartoon-theater-prop--rising {
+  animation: cartoonPropReveal 720ms ease-out both;
+}
+
+.cartoon-theater-prop--kite.cartoon-theater-prop--flying,
+.cartoon-theater-prop--kite.cartoon-theater-prop--rising {
+  animation: cartoonKiteLift 780ms ease-out both;
+}
+
+.cartoon-action-effect {
+  position: absolute;
+  left: 48%;
+  top: 28%;
+  width: 180px;
+  height: 120px;
+  transform: translateX(-50%);
+  pointer-events: none;
+  z-index: 6;
+}
+
+.cartoon-action-effect span {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  border: 3px solid #20314b;
+  background: #ffe36e;
+  transform: rotate(45deg);
+  animation: cartoonEffectPop 620ms ease-out both;
+}
+
+.cartoon-action-effect span:nth-child(1) { left: 18%; top: 42%; }
+.cartoon-action-effect span:nth-child(2) { left: 46%; top: 18%; animation-delay: 90ms; }
+.cartoon-action-effect span:nth-child(3) { left: 70%; top: 50%; animation-delay: 170ms; }
+
+.cartoon-action-effect--scan span {
+  width: 34px;
+  height: 6px;
+  border-radius: 999px;
+  transform: none;
+}
+
+.cartoon-action-effect--danger span,
+.cartoon-action-effect--crack span {
+  background: #ff6b6b;
+}
+
+.cartoon-action-effect--heart span,
+.cartoon-action-effect--repair span,
+.cartoon-action-effect--shine span,
+.cartoon-action-effect--reveal span {
+  background: #86e3ce;
+}
+
+.cartoon-scene-effects {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 5;
+}
+
+.cartoon-scene-effects span {
+  position: absolute;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.78);
+  border: 2px solid rgba(32, 49, 75, 0.45);
+  animation: cartoonSceneDetailFloat 900ms ease-out both;
+}
+
+.cartoon-scene-effects span:nth-child(1) { left: 22%; top: 20%; width: 44px; height: 8px; }
+.cartoon-scene-effects span:nth-child(2) { left: 55%; top: 28%; width: 36px; height: 7px; animation-delay: 80ms; }
+.cartoon-scene-effects span:nth-child(3) { left: 70%; top: 18%; width: 54px; height: 8px; animation-delay: 150ms; }
+.cartoon-scene-effects span:nth-child(4) { left: 42%; top: 46%; width: 24px; height: 24px; border-radius: 50%; background: #ffe36e; animation-delay: 210ms; }
+
+.cartoon-scene-effects--wind span {
+  background: rgba(142, 232, 255, 0.72);
+  border-color: rgba(32, 49, 75, 0.38);
+}
+
+.cartoon-scene-effects--confetti span,
+.cartoon-scene-effects--spark span,
+.cartoon-scene-effects--shine span {
+  border-radius: 6px;
+  background: #ffe36e;
+  transform: rotate(45deg);
+}
+
+.cartoon-scene-effects--clue span,
+.cartoon-scene-effects--idea span,
+.cartoon-scene-effects--reveal span {
+  background: #86e3ce;
+}
+
+.cartoon-caption-strip {
+  position: absolute;
+  left: 18px;
+  right: 18px;
+  bottom: 12px;
+  z-index: 8;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px;
+  border: 3px solid #20314b;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 5px 0 rgba(32, 49, 75, 0.12);
+  font-weight: 900;
+}
+
+.cartoon-caption-strip strong {
+  text-transform: capitalize;
+  color: #2454a6;
+}
+
+.cartoon-caption-strip span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cartoon-theater--compact .cartoon-caption-strip {
+  display: none;
+}
+
+.cartoon-theater__validation {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 9;
+  padding: 4px 8px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.85);
+  color: #a23b3b;
+  font-size: 10px;
+  font-weight: 900;
+}
+
+.cartoon-theater__debug {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 10;
+  max-width: 260px;
+  max-height: 160px;
+  overflow: auto;
+  margin: 0;
+  padding: 8px;
+  border: 2px solid #20314b;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.88);
+  color: #20314b;
+  font-size: 10px;
+  line-height: 1.25;
+  text-align: left;
+  pointer-events: none;
+}
+
+.cartoon-theater--compact .cartoon-theater__debug {
+  display: none;
+}
+
+@keyframes cartoonTheaterFramePop {
+  0% { opacity: 0; transform: translateY(10px) scale(0.985); }
+  18%, 100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes cartoonActorWalk {
+  0% { transform: translateX(-12px) rotate(-2deg); }
+  50% { transform: translateX(10px) rotate(2deg); }
+  100% { transform: translateX(0) rotate(0); }
+}
+
+@keyframes cartoonActorWork {
+  0% { transform: translateY(0) rotate(0); }
+  50% { transform: translateY(10px) rotate(-5deg); }
+  100% { transform: translateY(0) rotate(0); }
+}
+
+@keyframes cartoonActorReach {
+  0% { transform: translateX(0); }
+  55% { transform: translateX(18px) translateY(-4px); }
+  100% { transform: translateX(0); }
+}
+
+@keyframes cartoonActorCelebrate {
+  0% { transform: translateY(0) scale(1); }
+  45% { transform: translateY(-18px) scale(1.04); }
+  100% { transform: translateY(0) scale(1); }
+}
+
+@keyframes cartoonActorStrong {
+  0% { transform: translateX(0) rotate(0); }
+  45% { transform: translateX(-18px) rotate(-4deg); }
+  100% { transform: translateX(0) rotate(0); }
+}
+
+@keyframes cartoonPropReveal {
+  0% { transform: scale(0.7); opacity: 0.35; }
+  62% { transform: scale(1.14); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes cartoonKiteLift {
+  0% { transform: translateY(22px) rotate(-7deg) scale(0.78); opacity: 0.72; }
+  55% { transform: translateY(-26px) rotate(8deg) scale(1.08); opacity: 1; }
+  100% { transform: translateY(-16px) rotate(3deg) scale(1); opacity: 1; }
+}
+
+@keyframes cartoonEffectPop {
+  0% { transform: translateY(14px) rotate(45deg) scale(0.3); opacity: 0; }
+  50% { opacity: 1; }
+  100% { transform: translateY(-24px) rotate(90deg) scale(1.1); opacity: 0; }
+}
+
+@keyframes cartoonSceneDetailFloat {
+  0% { opacity: 0; transform: translateX(-18px) translateY(10px) scale(0.72); }
+  35% { opacity: 1; }
+  100% { opacity: 0; transform: translateX(28px) translateY(-14px) scale(1.05); }
+}
+
+@keyframes cartoonBgTwinkle {
+  0%, 100% { opacity: 0.58; transform: translateY(0); }
+  50% { opacity: 1; transform: translateY(-2px); }
+}
+
+@keyframes cartoonBgFloat {
+  0%, 100% { transform: translateY(0) scale(1); opacity: 0.72; }
+  50% { transform: translateY(-6px) scale(1.03); opacity: 1; }
+}
+
+@keyframes cartoonBgSteam {
+  0%, 100% { transform: translateY(0); opacity: 0.45; }
+  50% { transform: translateY(-9px); opacity: 0.82; }
+}
+
+@keyframes cartoonBgGlow {
+  0%, 100% { opacity: 0.68; }
+  50% { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cartoon-theater--animate .cartoon-theater__frame {
+    animation: none;
+    opacity: 0;
+  }
+
+  .cartoon-theater--animate .cartoon-theater__frame--last {
+    opacity: 1;
+  }
+
+  .cartoon-actor,
+  .cartoon-theater-prop,
+  .cartoon-action-effect span,
+  .cartoon-scene-effects span,
+  .cartoon-bg-ambient {
+    animation: none !important;
+  }
+}

@@ -1,0 +1,180 @@
+.level3-mascot {
+  --mascot-size: 4.4rem;
+  position: relative;
+  width: var(--mascot-size);
+  height: var(--mascot-size);
+  flex: 0 0 auto;
+  display: inline-block;
+}
+
+.level3-mascot--md { --mascot-size: 7.5rem; }
+.level3-mascot--lg { --mascot-size: 11rem; }
+.level3-mascot--xl { --mascot-size: 16rem; }
+
+.level3-mascot__face {
+  display: block;
+  position: relative;
+  width: 80%;
+  height: 80%;
+  margin: 10%;
+  border: 4px solid #1c2b46;
+  border-radius: 45% 55% 48% 52%;
+  background: #ffd965;
+  box-shadow:
+    inset -0.35rem -0.55rem 0 rgba(216, 142, 31, 0.16),
+    inset 0.28rem 0.36rem 0 rgba(255, 255, 255, 0.35);
+  transform-origin: 50% 70%;
+}
+
+.level3-mascot__eye {
+  position: absolute;
+  top: 38%;
+  width: 11%;
+  height: 13%;
+  border-radius: 999px;
+  background: #1c2b46;
+  transform: translateY(-50%);
+}
+
+.level3-mascot__eye--left {
+  left: 31%;
+}
+
+.level3-mascot__eye--right {
+  right: 31%;
+}
+
+.level3-mascot__mouth {
+  position: absolute;
+  left: 50%;
+  top: 60%;
+  width: 24%;
+  height: 15%;
+  border-radius: 0 0 999px 999px;
+  background: #f06b6b;
+  border: 3px solid #1c2b46;
+  border-top: 0;
+  transform: translateX(-50%);
+}
+
+.level3-mascot__spark {
+  position: absolute;
+  width: 18%;
+  height: 18%;
+  border-radius: 999px;
+  background: var(--level3-accent, #4f7cff);
+}
+
+.level3-mascot__spark--one {
+  right: 2%;
+  top: 4%;
+}
+
+.level3-mascot__spark--two {
+  bottom: 5%;
+  left: 0;
+  background: #ff7a59;
+}
+
+.level3-mascot__spark--three {
+  top: 50%;
+  right: -10%;
+  background: #36c4ff;
+  width: 12%;
+  height: 12%;
+  opacity: 0;
+}
+
+.level3-mascot--ready .level3-mascot__face {
+  animation: level3MascotIdle 2.6s ease-in-out infinite;
+}
+
+.level3-mascot--ready .level3-mascot__spark--one {
+  animation: level3SparkPulse 1.4s ease-in-out infinite alternate;
+}
+
+.level3-mascot--ready .level3-mascot__spark--two {
+  animation: level3SparkPulse 1.6s ease-in-out infinite alternate;
+  animation-delay: 0.4s;
+}
+
+.level3-mascot--thinking .level3-mascot__face {
+  animation: level3MascotPogo 0.85s cubic-bezier(0.5, 0, 0.4, 1) infinite;
+}
+
+.level3-mascot--thinking .level3-mascot__spark--one,
+.level3-mascot--thinking .level3-mascot__spark--two,
+.level3-mascot--thinking .level3-mascot__spark--three {
+  animation: level3SparkOrbit 1.6s linear infinite;
+  opacity: 1;
+}
+
+.level3-mascot--thinking .level3-mascot__spark--two {
+  animation-delay: 0.55s;
+}
+
+.level3-mascot--thinking .level3-mascot__spark--three {
+  animation-delay: 1.1s;
+}
+
+.level3-mascot--celebrating .level3-mascot__face {
+  animation: level3MascotSpin 1.4s ease-in-out infinite;
+}
+
+.level3-mascot--celebrating .level3-mascot__spark--one,
+.level3-mascot--celebrating .level3-mascot__spark--two,
+.level3-mascot--celebrating .level3-mascot__spark--three {
+  animation: level3SparkBurst 0.9s ease-out infinite;
+  opacity: 1;
+}
+
+@keyframes level3MascotIdle {
+  0%, 100% { transform: translateY(0) rotate(-1deg); }
+  50%      { transform: translateY(-4%) rotate(2deg); }
+}
+
+@keyframes level3MascotBounce {
+  0%, 100% { transform: translateY(0) scale(1); }
+  40%      { transform: translateY(-12%) scale(1.04); }
+  60%      { transform: translateY(-8%) scale(0.98); }
+}
+
+@keyframes level3MascotPogo {
+  0%   { transform: translateY(0) rotate(-6deg) scale(1); }
+  20%  { transform: translateY(-22%) rotate(8deg) scale(1.04, 0.96); }
+  45%  { transform: translateY(0)    rotate(-3deg) scale(0.95, 1.08); }
+  70%  { transform: translateY(-10%) rotate(5deg)  scale(1.02, 0.98); }
+  100% { transform: translateY(0) rotate(-6deg) scale(1); }
+}
+
+@keyframes level3MascotSpin {
+  0%   { transform: rotate(-12deg) scale(1); }
+  50%  { transform: rotate(14deg) scale(1.08); }
+  100% { transform: rotate(-12deg) scale(1); }
+}
+
+@keyframes level3SparkPulse {
+  0%   { transform: scale(0.85); opacity: 0.65; }
+  100% { transform: scale(1.2); opacity: 1; }
+}
+
+@keyframes level3SparkOrbit {
+  0%   { transform: translate(0, 0) scale(0.9); opacity: 0.7; }
+  25%  { transform: translate(-60%, -30%) scale(1.6); opacity: 1; }
+  50%  { transform: translate(-30%, 60%) scale(1.1); opacity: 0.6; }
+  75%  { transform: translate(50%, 30%) scale(1.4); opacity: 0.95; }
+  100% { transform: translate(0, 0) scale(0.9); opacity: 0.7; }
+}
+
+@keyframes level3SparkBurst {
+  0%   { transform: translate(0, 0) scale(0.6); opacity: 0; }
+  40%  { opacity: 1; }
+  100% { transform: translate(20%, -40%) scale(1.5); opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .level3-mascot__face,
+  .level3-mascot__spark {
+    animation: none !important;
+  }
+}

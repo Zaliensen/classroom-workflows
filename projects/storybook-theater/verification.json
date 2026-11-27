@@ -1,0 +1,55 @@
+{
+  "review_date": "2026-11-27",
+  "edition": "Original-derived source with a local deterministic review mode and text-only theater",
+  "environment": { "node": "24.15.0", "react": "19.2.4", "vite": "8.4.0", "platform": "Windows" },
+  "commands": [
+    { "command": "npm ci --ignore-scripts", "exit_code": 0, "dependency_audit": "0 vulnerabilities reported on review date" },
+    { "command": "npm test", "exit_code": 0 },
+    { "command": "npm run build", "exit_code": 0 }
+  ],
+  "unit_and_integration_checks": {
+    "fixture_book_pages": 12,
+    "fixture_quality_report_passed": true,
+    "repeatable_local_output": true,
+    "fixed_fictional_identity": true,
+    "cancellation": true,
+    "attempted_network_calls": 0,
+    "mock_provider_failover_and_quality_checks": "passed",
+    "default_live_broker_disabled": true,
+    "non_loopback_and_non_reader_requests_rejected": true,
+    "remote_voice_rejected_and_local_voice_allowed": true
+  },
+  "text_theater_render_checks": {
+    "count": 5,
+    "status": "passed",
+    "scope": "Active page, polished-text priority, text escaping, empty state and artwork omission disclosure"
+  },
+  "browser_checks": {
+    "status": "passed",
+    "count": 11,
+    "scope": "One complete two-choice touch path: eight selections to a twelve-page book; keyboard activation and page turn, synchronized text and counters, page bounds, remote-voice refusal, finalize summary and New Story reset",
+    "external_requests": 0,
+    "author_api_requests": 0,
+    "camera_calls": 0,
+    "page_errors": 0,
+    "console_errors": 0,
+    "failed_requests": 0,
+    "local_storage_keys": 0,
+    "session_storage_keys": 0,
+    "mobile_viewport_width": 390,
+    "mobile_scroll_width": 390
+  },
+  "publication_review": {
+    "static_text_and_filename_review": "No detected credential signatures, contact details, absolute private paths, non-neutral learner-name defaults or embedded raster/audio/video data in the reviewed source",
+    "excluded": ["environment files", "original media", "training corpus", "asset work queues", "saved stories and reports", "logs", "source Git history", "installed dependencies", "build output"],
+    "original_source_changed": false,
+    "live_provider_calls_performed": false
+  },
+  "limits": [
+    "The full theme and branch space was not exhaustively tested; draft labels and prose require human review.",
+    "Original illustrated playback, gaze accuracy, hosted AI and classroom effectiveness were not validated by this release.",
+    "The build warns about an approximately 1.81 MB minified / 450 kB compressed experience chunk.",
+    "This is not an accessibility certification, production security audit or student-data compliance determination.",
+    "Dependency audit results are a point-in-time observation."
+  ]
+}

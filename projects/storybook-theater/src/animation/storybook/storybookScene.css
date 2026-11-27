@@ -1,0 +1,164 @@
+.storybook-scene__actor-stage {
+  transition:
+    left 680ms cubic-bezier(0.22, 1, 0.36, 1),
+    bottom 520ms ease,
+    width 420ms ease;
+  will-change: left, bottom, width;
+}
+
+.storybook-scene__prop-stage {
+  transition:
+    left 560ms cubic-bezier(0.22, 1, 0.36, 1),
+    bottom 460ms ease;
+  will-change: left, bottom;
+}
+
+.storybook-avatar__sprite {
+  transform-origin: 50% 88%;
+  will-change: transform;
+}
+
+.storybook-scene__actor-stage svg[aria-hidden="true"] {
+  transform-origin: 50% 88%;
+  will-change: transform;
+}
+
+.storybook-avatar--idle .storybook-avatar__sprite {
+  animation: storybook-avatar-breathe 1500ms ease-in-out infinite;
+}
+
+.storybook-scene__actor-stage[data-avatar-pose="idle"] svg[aria-hidden="true"] {
+  animation: storybook-avatar-breathe 1500ms ease-in-out infinite;
+}
+
+.storybook-avatar--walk .storybook-avatar__sprite {
+  animation: storybook-avatar-walk 560ms ease-in-out infinite;
+}
+
+.storybook-scene__actor-stage[data-avatar-pose="walk"] svg[aria-hidden="true"] {
+  animation: storybook-avatar-walk 560ms ease-in-out infinite;
+}
+
+.storybook-avatar--point .storybook-avatar__sprite {
+  animation: storybook-avatar-point 760ms ease-in-out infinite alternate;
+}
+
+.storybook-scene__actor-stage[data-avatar-pose="point"] svg[aria-hidden="true"] {
+  animation: storybook-avatar-point 760ms ease-in-out infinite alternate;
+}
+
+.storybook-avatar--work .storybook-avatar__sprite {
+  animation: storybook-avatar-work 640ms ease-in-out infinite alternate;
+}
+
+.storybook-scene__actor-stage[data-avatar-pose="work"] svg[aria-hidden="true"] {
+  animation: storybook-avatar-work 640ms ease-in-out infinite alternate;
+}
+
+.storybook-avatar--think .storybook-avatar__sprite {
+  animation: storybook-avatar-think 1200ms ease-in-out infinite;
+}
+
+.storybook-scene__actor-stage[data-avatar-pose="think"] svg[aria-hidden="true"] {
+  animation: storybook-avatar-think 1200ms ease-in-out infinite;
+}
+
+.storybook-avatar--surprised .storybook-avatar__sprite {
+  animation: storybook-avatar-surprised 780ms ease-out infinite;
+}
+
+.storybook-scene__actor-stage[data-avatar-pose="surprised"] svg[aria-hidden="true"] {
+  animation: storybook-avatar-surprised 780ms ease-out infinite;
+}
+
+.storybook-avatar--celebrate .storybook-avatar__sprite {
+  animation: storybook-avatar-celebrate 720ms ease-in-out infinite;
+}
+
+.storybook-scene__actor-stage[data-avatar-pose="celebrate"] svg[aria-hidden="true"] {
+  animation: storybook-avatar-celebrate 720ms ease-in-out infinite;
+}
+
+@keyframes storybook-avatar-breathe {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-2px) scale(1.015);
+  }
+}
+
+@keyframes storybook-avatar-walk {
+  0%, 100% {
+    transform: translate(0, 0) rotate(-1deg);
+  }
+  25% {
+    transform: translate(4px, -5px) rotate(2deg);
+  }
+  50% {
+    transform: translate(8px, 0) rotate(-2deg);
+  }
+  75% {
+    transform: translate(4px, -4px) rotate(1deg);
+  }
+}
+
+@keyframes storybook-avatar-point {
+  from {
+    transform: translateY(-2px) rotate(-5deg) scaleX(1.04);
+  }
+  to {
+    transform: translate(8px, -4px) rotate(-9deg) scaleX(1.08);
+  }
+}
+
+@keyframes storybook-avatar-work {
+  from {
+    transform: translate(-3px, -1px) rotate(4deg) scaleX(1.02);
+  }
+  to {
+    transform: translate(7px, -3px) rotate(-6deg) scaleX(1.06);
+  }
+}
+
+@keyframes storybook-avatar-think {
+  0%, 100% {
+    transform: translateY(0) rotate(2deg);
+  }
+  50% {
+    transform: translateY(-3px) rotate(-3deg);
+  }
+}
+
+@keyframes storybook-avatar-surprised {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  40% {
+    transform: translateY(-7px) scale(1.08);
+  }
+}
+
+@keyframes storybook-avatar-celebrate {
+  0%, 100% {
+    transform: translateY(0) rotate(-2deg) scale(1);
+  }
+  45% {
+    transform: translateY(-10px) rotate(5deg) scale(1.08);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .storybook-scene__actor-stage,
+  .storybook-scene__prop-stage {
+    transition-duration: 1ms;
+  }
+
+  .storybook-avatar__sprite {
+    animation: none !important;
+  }
+
+  .storybook-scene__actor-stage svg[aria-hidden="true"] {
+    animation: none !important;
+  }
+}

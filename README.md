@@ -14,6 +14,7 @@ The collection demonstrates workflow design, data interpretation and technical i
 
 ## Selected implementations
 
+- [Accessible Storybook Generator and Theater](projects/storybook-theater/README.md): carry supported story choices into a structured book and synchronized playback; includes a local review mode and the recovered React application source.
 - [Lesson Evidence Workflow](projects/lesson-evidence-workflow/README.md): preserve first responses and distinguish access support from answer help.
 - [World Plate](projects/world-plate/README.md): follow a restaurant workflow from recipes and prices to customer service.
 - [World Food Truck](projects/world-food-truck/README.md): turn a planning activity into an ordered setup, review and delivery flow.
@@ -22,10 +23,11 @@ The collection demonstrates workflow design, data interpretation and technical i
 
 ## Collection
 
-Nine packages provide runnable demos; seven contain documentation or reviewed code references. Shared themes and versions are grouped instead of presented as separate completed applications.
+Nine packages provide standalone demos, one contains a React application with a local review mode, and seven contain documentation or reviewed code references. Shared themes and versions are grouped instead of presented as separate completed applications.
 
 | Project | Treatment | Evidence |
 | --- | --- | --- |
+| [Accessible Storybook Generator and Theater](projects/storybook-theater/README.md) | Original-derived React source with a local review mode | Structured story choices, book composition and shared playback data; original artwork and hosted AI are excluded from the default review experience. |
 | [Lesson Evidence Workflow](projects/lesson-evidence-workflow/README.md) | Reduced source-derived demo | First response versus retry; access support versus answer help; unknown observations and condition-aware comparisons. |
 | [Animal Habitats](projects/animal-habitats/README.md) | Reduced source-derived demo | Passage, vocabulary and word-building tasks with adjustable answer fields and teacher pacing. |
 | [Classroom Reading Studio](projects/classroom-reading-studio/README.md) | Reduced source-derived demo | Printed word inspection, manual scanning and explicit supported completion. |
@@ -51,7 +53,7 @@ Serve this repository with an existing Python installation:
 python -m http.server 8765 --bind 127.0.0.1
 ```
 
-Then open `http://127.0.0.1:8765/projects/lesson-evidence-workflow/`. Each runnable package contains an `index.html`; source-reference packages have no app entry point. Follow the individual README for its exact test command and limits. No dependency installation is needed for the classroom demos.
+Then open `http://127.0.0.1:8765/projects/lesson-evidence-workflow/`. No dependency installation is needed for the nine standalone classroom demos. The Storybook Generator is a separate React/Vite package: follow its README for Node installation, local preview and tests. Source-reference packages have no app entry point.
 
 Testing covers selected state transitions, activity generation, scoring, input and link behavior. It does not establish learning outcomes, assistive-device compatibility or production reliability.
 

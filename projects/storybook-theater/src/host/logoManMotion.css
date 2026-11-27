@@ -1,0 +1,332 @@
+.logoman-host {
+  --dwell: 0;
+  --dwell-offset: 515;
+  --present-tilt: 0deg;
+}
+
+.logoman-host[data-host-side="left"] {
+  --present-tilt: -6deg;
+}
+
+.logoman-host[data-host-side="right"] {
+  --present-tilt: 6deg;
+}
+
+.logoman-host__arm,
+.logoman-host__hand,
+.logoman-host__head-group,
+.logoman-host__pupil-group,
+.logoman-host__body,
+.logoman-host__chest,
+.logoman-host__svg,
+.logoman-host__thought,
+.logoman-host__confetti-dot {
+  transform-box: fill-box;
+}
+
+.logoman-host__body,
+.logoman-host__chest {
+  transform-origin: 50% 85%;
+}
+
+.logoman-host__head-group {
+  transform-origin: 88px 86px;
+}
+
+.logoman-host__arm--left {
+  transform-origin: 55px 116px;
+}
+
+.logoman-host__arm--right {
+  transform-origin: 124px 116px;
+}
+
+.logoman-host__hand--left {
+  transform-origin: 23px 154px;
+}
+
+.logoman-host__hand--right {
+  transform-origin: 158px 153px;
+}
+
+.logoman-host__pupil-group {
+  transform-origin: 81px 68px;
+  animation: logoman-eye-blink 5.2s ease-in-out infinite;
+}
+
+.logoman-host__body,
+.logoman-host__chest {
+  animation: logoman-breath 2s ease-in-out infinite;
+}
+
+.logoman-host[data-host-quiet="true"] .logoman-host__body,
+.logoman-host[data-host-quiet="true"] .logoman-host__chest {
+  animation: none;
+}
+
+.logoman-host__dwell-track,
+.logoman-host__dwell-progress {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.logoman-host__dwell-progress {
+  stroke-dasharray: 515;
+  stroke-dashoffset: var(--dwell-offset);
+  transform: rotate(-90deg);
+  transform-origin: 90px 96px;
+  transition: stroke-dashoffset 120ms linear, opacity 160ms ease;
+}
+
+.logoman-host[data-selection-active="true"] .logoman-host__dwell-track,
+.logoman-host[data-selection-active="true"] .logoman-host__dwell-progress {
+  opacity: 1;
+}
+
+.logoman-host__thought,
+.logoman-host__confetti,
+.logoman-host__confetti-dot {
+  opacity: 0;
+}
+
+.logoman-host--soft-lost {
+  opacity: 0.6;
+  filter: grayscale(30%);
+}
+
+.logoman-host[data-host-gesture="wave"] .logoman-host__arm--right,
+.logoman-host[data-host-gesture="wave"] .logoman-host__hand--right {
+  animation: logoman-wave 1.2s ease-in-out infinite alternate;
+}
+
+.logoman-host[data-host-gesture="lookLeft"] .logoman-host__pupil-group,
+.logoman-host[data-host-gesture="pointLeft"] .logoman-host__pupil-group {
+  animation: logoman-look-left 1.1s ease-in-out infinite alternate;
+}
+
+.logoman-host[data-host-gesture="lookRight"] .logoman-host__pupil-group,
+.logoman-host[data-host-gesture="pointRight"] .logoman-host__pupil-group {
+  animation: logoman-look-right 1.1s ease-in-out infinite alternate;
+}
+
+.logoman-host[data-host-gesture="pointLeft"] .logoman-host__arm--left,
+.logoman-host[data-host-gesture="pointLeft"] .logoman-host__hand--left {
+  animation: logoman-point-left 0.4s ease-out forwards;
+}
+
+.logoman-host[data-host-gesture="pointRight"] .logoman-host__arm--right,
+.logoman-host[data-host-gesture="pointRight"] .logoman-host__hand--right {
+  animation: logoman-point-right 0.4s ease-out forwards;
+}
+
+.logoman-host[data-host-gesture="clap"] .logoman-host__hand--left {
+  animation: logoman-clap-left 0.5s ease-in-out 3;
+}
+
+.logoman-host[data-host-gesture="clap"] .logoman-host__hand--right {
+  animation: logoman-clap-right 0.5s ease-in-out 3;
+}
+
+.logoman-host[data-host-gesture="clap"] .logoman-host__arm--left {
+  animation: logoman-clap-arm-left 0.5s ease-in-out 3;
+}
+
+.logoman-host[data-host-gesture="clap"] .logoman-host__arm--right {
+  animation: logoman-clap-arm-right 0.5s ease-in-out 3;
+}
+
+.logoman-host[data-host-gesture="bounce"] .logoman-host__svg {
+  animation: logoman-bounce 0.6s ease-in-out 2;
+}
+
+.logoman-host[data-host-gesture="nod"] .logoman-host__head-group {
+  animation: logoman-nod 0.6s ease-in-out infinite;
+}
+
+.logoman-host[data-host-gesture="think"] .logoman-host__head-group {
+  animation: logoman-think-head 1.4s ease-in-out infinite alternate;
+}
+
+.logoman-host[data-host-gesture="think"] .logoman-host__thought {
+  animation: logoman-thought-pop 1.4s ease-in-out infinite;
+}
+
+.logoman-host[data-host-gesture="celebrate"] .logoman-host__svg {
+  animation: logoman-celebrate-spin 1.1s ease-in-out infinite;
+}
+
+.logoman-host[data-host-gesture="celebrate"] .logoman-host__arm--left,
+.logoman-host[data-host-gesture="celebrate"] .logoman-host__hand--left {
+  animation: logoman-celebrate-left 0.55s ease-in-out infinite alternate;
+}
+
+.logoman-host[data-host-gesture="celebrate"] .logoman-host__arm--right,
+.logoman-host[data-host-gesture="celebrate"] .logoman-host__hand--right {
+  animation: logoman-celebrate-right 0.55s ease-in-out infinite alternate;
+}
+
+.logoman-host[data-host-gesture="celebrate"] .logoman-host__confetti,
+.logoman-host[data-host-gesture="celebrate"] .logoman-host__confetti-dot {
+  animation: logoman-confetti 1.1s ease-out infinite;
+}
+
+.logoman-host[data-host-gesture="presentChoice"] .logoman-host__svg {
+  animation: logoman-present-choice 1.35s ease-in-out infinite alternate;
+}
+
+.logoman-host[data-host-gesture="listenPose"] .logoman-host__head-group {
+  animation: logoman-listen-tilt 1.5s ease-in-out infinite alternate;
+}
+
+.logoman-host[data-host-gesture="listenPose"] .logoman-host__pupil-group {
+  animation: logoman-eye-contact 1.5s ease-in-out infinite alternate;
+}
+
+.logoman-host[data-host-gesture="storyPose"] .logoman-host__body,
+.logoman-host[data-host-gesture="storyPose"] .logoman-host__chest {
+  animation: logoman-story-breath 3.6s ease-in-out infinite;
+}
+
+@keyframes logoman-breath {
+  0%, 100% { transform: scaleY(1); }
+  50% { transform: scaleY(1.02); }
+}
+
+@keyframes logoman-story-breath {
+  0%, 100% { transform: scaleY(1); }
+  50% { transform: scaleY(1.035); }
+}
+
+@keyframes logoman-eye-blink {
+  0%, 92%, 100% { transform: scaleY(1); }
+  94%, 96% { transform: scaleY(0.18); }
+}
+
+@keyframes logoman-wave {
+  0% { transform: rotate(0deg); }
+  50% { transform: rotate(-20deg); }
+  100% { transform: rotate(0deg); }
+}
+
+@keyframes logoman-look-left {
+  0%, 100% { transform: translateX(-3px) scaleY(1); }
+  48% { transform: translateX(-3px) scaleY(1); }
+  52% { transform: translateX(-3px) scaleY(0.2); }
+  56% { transform: translateX(-3px) scaleY(1); }
+}
+
+@keyframes logoman-look-right {
+  0%, 100% { transform: translateX(3px) scaleY(1); }
+  48% { transform: translateX(3px) scaleY(1); }
+  52% { transform: translateX(3px) scaleY(0.2); }
+  56% { transform: translateX(3px) scaleY(1); }
+}
+
+@keyframes logoman-point-left {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(15deg) translateX(-4px); }
+}
+
+@keyframes logoman-point-right {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(-15deg) translateX(4px); }
+}
+
+@keyframes logoman-clap-left {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(55px, -22px); }
+}
+
+@keyframes logoman-clap-right {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(-55px, -22px); }
+}
+
+@keyframes logoman-clap-arm-left {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(-18deg) translate(10px, -10px); }
+}
+
+@keyframes logoman-clap-arm-right {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(18deg) translate(-10px, -10px); }
+}
+
+@keyframes logoman-bounce {
+  0%, 100% { transform: translateY(0); }
+  45% { transform: translateY(-8px); }
+}
+
+@keyframes logoman-nod {
+  0% { transform: rotate(0deg); }
+  35% { transform: rotate(-8deg); }
+  70% { transform: rotate(8deg); }
+  100% { transform: rotate(0deg); }
+}
+
+@keyframes logoman-think-head {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(5deg); }
+}
+
+@keyframes logoman-thought-pop {
+  0%, 100% { opacity: 0.35; transform: translateY(3px) scale(0.88); }
+  45% { opacity: 1; transform: translateY(-3px) scale(1); }
+}
+
+@keyframes logoman-celebrate-spin {
+  0% { transform: translateY(0) rotate(0deg) scale(1); }
+  32% { transform: translateY(-8px) rotate(8deg) scale(1.1); }
+  70% { transform: translateY(-5px) rotate(360deg) scale(1.04); }
+  100% { transform: translateY(0) rotate(360deg) scale(1); }
+}
+
+@keyframes logoman-celebrate-left {
+  from { transform: rotate(0deg) translateY(0); }
+  to { transform: rotate(22deg) translateY(-8px); }
+}
+
+@keyframes logoman-celebrate-right {
+  from { transform: rotate(0deg) translateY(0); }
+  to { transform: rotate(-22deg) translateY(-8px); }
+}
+
+@keyframes logoman-confetti {
+  0% { opacity: 0; transform: translateY(8px) scale(0.7); }
+  30% { opacity: 1; transform: translateY(-10px) scale(1); }
+  100% { opacity: 0; transform: translateY(22px) scale(0.85); }
+}
+
+@keyframes logoman-present-choice {
+  from { transform: rotate(0deg) translateY(0); }
+  to { transform: rotate(var(--present-tilt)) translateY(-2px); }
+}
+
+@keyframes logoman-listen-tilt {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(3deg); }
+}
+
+@keyframes logoman-eye-contact {
+  from { transform: translate(0, 0) scaleY(1); }
+  to { transform: translate(1px, -1px) scaleY(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logoman-host *,
+  .logoman-host::before,
+  .logoman-host::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+.logoman-host[data-reduced-motion="true"] *,
+.logoman-host[data-reduced-motion="true"]::before,
+.logoman-host[data-reduced-motion="true"]::after,
+.logoman-host--reduced-motion *,
+.logoman-host--reduced-motion::before,
+.logoman-host--reduced-motion::after {
+  animation: none !important;
+  transition: none !important;
+}

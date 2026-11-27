@@ -1,0 +1,54 @@
+.logoman-host {
+  --host-size: 150px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: min(92vw, 520px);
+  pointer-events: none;
+  z-index: 12;
+}
+
+.logoman-host--inline,
+.logoman-host--choice,
+.logoman-host--level3 {
+  position: relative;
+  justify-content: center;
+}
+
+.logoman-host--story {
+  position: relative;
+  justify-content: flex-end;
+  margin: 0 auto 8px;
+}
+
+.logoman-host--compact {
+  --host-size: 104px;
+  gap: 8px;
+}
+
+.logoman-host__svg {
+  width: var(--host-size);
+  height: auto;
+  flex: 0 0 var(--host-size);
+  filter: drop-shadow(0 12px 18px rgba(29, 43, 83, 0.18));
+  transform-origin: 50% 92%;
+}
+
+.logoman-host__bubble {
+  max-width: min(52vw, 340px);
+  padding: 10px 14px;
+  border: 3px solid #1d2b53;
+  border-radius: 18px;
+  background: #fff8d8;
+  color: #1d2b53;
+  font-weight: 900;
+  font-size: clamp(16px, 2.2vw, 24px);
+  line-height: 1.14;
+  box-shadow: 0 8px 0 rgba(29, 43, 83, 0.12);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logoman-host__svg {
+    animation: none !important;
+  }
+}
