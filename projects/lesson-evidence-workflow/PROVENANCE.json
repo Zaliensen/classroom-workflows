@@ -1,0 +1,115 @@
+{
+  "prepared_date": "2026-11-26",
+  "archives": [
+    {
+      "family": "jungle",
+      "archive_basename": "Jungle_Book_Studio_Latest_Animated_2026_11_04.zip",
+      "archive_sha256": "da812a005b6f5a12caa912b5e14bed766e85ac120cff966626bd053e85471bb0",
+      "html_sha256": "a52643808150057d09d6de4ceb4e31ca53a130a4ef5c3c69885c9381a2fb9062",
+      "original_executed": false
+    },
+    {
+      "family": "mother",
+      "archive_basename": "Mother_Hen_18_Minute_Runway_Direct_Save_Fixed_Package.zip",
+      "archive_sha256": "b0a10b74d9f346d8af54ebb2187b5ba92fac837bd6ad7df933cefac078783231",
+      "html_sha256": "9819865f5106542ec5980c50cd5b5f6c1562b8d5b4c98bf770fd520df4028c84",
+      "original_executed": false
+    }
+  ],
+  "reused": [
+    {
+      "source_family": "mother",
+      "script_index_zero_based": 5,
+      "name": "MEASURE",
+      "kind": "constant",
+      "reuse": "Exact initializer; declaration reformatted.",
+      "initializer_sha256": "4ee02cea1a75a93ad29f1f97cfe002ac2ea9135fd0a89d4df4a29d64b0bb64f1"
+    },
+    {
+      "source_family": "mother",
+      "script_index_zero_based": 5,
+      "name": "valid",
+      "kind": "constant",
+      "reuse": "Exact initializer; declaration reformatted.",
+      "initializer_sha256": "fe13eece0b23e293f939fa35e5e45df6b9c7f06e0d545f50964b82d695f3c195"
+    },
+    {
+      "source_family": "mother",
+      "script_index_zero_based": 5,
+      "name": "firstOutcome",
+      "kind": "constant",
+      "reuse": "Exact initializer; declaration reformatted.",
+      "initializer_sha256": "d49ab12a745b1f5677359d2c7898d66aa92458c44a341b440af7177950dd296f"
+    },
+    {
+      "source_family": "mother",
+      "script_index_zero_based": 5,
+      "name": "promptEvents",
+      "kind": "function",
+      "reuse": "Exact recovered function text, wrapped in a new isolated module.",
+      "sha256": "76cb171d8368771105fa7d6b1e2f1e597dc840f31b2ce6b4eeca4b1f6101a900"
+    },
+    {
+      "source_family": "mother",
+      "script_index_zero_based": 5,
+      "name": "assistanceBeforeInitial",
+      "kind": "function",
+      "reuse": "Exact recovered function text, wrapped in a new isolated module.",
+      "sha256": "82e54ae2d1495df38f9461e426fd1722ad2339f5a06a07e4c6eca795c4a9dd6d"
+    },
+    {
+      "source_family": "mother",
+      "script_index_zero_based": 5,
+      "name": "answerHelpBeforeInitial",
+      "kind": "function",
+      "reuse": "Exact recovered function text, wrapped in a new isolated module.",
+      "sha256": "ac0566f18a1aa957ae23ee5f43dcd920117dd7c2bd794a593c71c3daf8b03615"
+    },
+    {
+      "source_family": "mother",
+      "script_index_zero_based": 5,
+      "name": "independence",
+      "kind": "function",
+      "reuse": "Exact recovered function text, wrapped in a new isolated module.",
+      "sha256": "dbd90a204d864510a00adb5651bec8e10272ce2d8af5b3e10a3afd7fd1da8b47"
+    },
+    {
+      "source_family": "mother",
+      "script_index_zero_based": 5,
+      "name": "eligible",
+      "kind": "function",
+      "reuse": "Exact recovered function text, wrapped in a new isolated module.",
+      "sha256": "ba81b2694215b652ec9d03fb47ec42d18ded9aeca19539184d48fa1267d354ee"
+    },
+    {
+      "source_family": "jungle",
+      "script_index_zero_based": 9,
+      "name": "hash",
+      "kind": "constant",
+      "reuse": "Exact initializer; declaration reformatted.",
+      "initializer_sha256": "d525e4e3c001453502402551a8a6b33880e4d47226b56be504a25e8130471b54"
+    },
+    {
+      "source_family": "jungle",
+      "script_index_zero_based": 9,
+      "name": "conditionSignature",
+      "kind": "function",
+      "reuse": "Exact recovered function text, wrapped in a new isolated module.",
+      "sha256": "c3613a2cbc57eef8f56855bbaadcf7b94c3538b3a3403ec4f68284aa6d2d2492"
+    }
+  ],
+  "new_files": [
+    "index.html",
+    "styles.css",
+    "app.js",
+    "tests.cjs"
+  ],
+  "new_logic": [
+    "module wrapper",
+    "classifyScenario adapter",
+    "compareConditions adapter",
+    "synthetic scenario fixtures and UI"
+  ],
+  "excluded": "All original rosters, profiles, goals, logs, records, recordings, photos, media, book text, book artwork, storage/export/capture paths and remote URLs.",
+  "authorship": "Creator and classroom workflow designer: Zachary Halaby. Developed and iterated with AI coding assistance. Project ownership confirmed by the creator; software license not yet selected."
+}

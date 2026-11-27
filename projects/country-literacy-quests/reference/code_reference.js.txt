@@ -1,0 +1,24 @@
+// Documentation excerpts only. Not a complete or standalone application.
+
+// Source: France_Quest_10_Arcade_YouTube_Update.zip
+// Generic extract; no source data or assets included.
+function getLessonList() {
+  return state.settings.lessonMode === "quick" ? [LESSONS[0], LESSONS[2], LESSONS[3], LESSONS[5], LESSONS[7]] : LESSONS;
+}
+
+// Source: France_Quest_10_Arcade_YouTube_Update.zip
+// Generic extract; no source data or assets included.
+function boardCoordinates(index) {
+  const row = Math.floor(index / 8);
+  const inRow = index % 8;
+  const order = row % 2 === 0 ? inRow : 7 - inRow;
+  const x = 7.2 + order * 12.25;
+  const yRows = [89, 70, 51, 32, 13];
+  const wave = Math.sin((order + row * .6) * 1.15) * 2.1;
+  const tilt = ((index * 17) % 11) - 5;
+  return { x, y: yRows[row] + wave, tilt };
+}
+
+// Source: Japan_Red_Sun_Compass_Mystery_Guided.html
+// Generic extract; no source data or assets included.
+function guidedSteps(active){const order=['story','explore','quiz','piece'];const labels={story:'Story',explore:'Look',quiz:'Answer',piece:'Prize'};const at=order.indexOf(active);return `<div class="guided-steps">${order.map((key,i)=>`<div class="guided-step ${i<at?'done':''} ${key===active?'active':''}"><b>${i<at?'✓':i+1}</b>${labels[key]}</div>`).join('')}</div>`}

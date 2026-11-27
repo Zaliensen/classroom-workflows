@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-26",
+  "creator": "Zachary Halaby",
+  "assistance": "Developed and iterated with AI coding assistance.",
+  "selection": "One source snapshot per distinct family, selected from the latest matching Sent attachment metadata. Sent time is a version lead, not proof of global latest across all sources.",
+  "slug": "music-literacy-activity",
+  "source": "jingle_bell_rock_music_activity.html",
+  "sent": "2026-09-29 08:37",
+  "source_sha256": "5f1a32a45f643387f9cca101bbd76eaddabffc3e0654c995cae5081f71d04daa",
+  "status": "Actual source retained with presentation-only changes",
+  "original_function_count": 24,
+  "unchanged_functions": [
+    "feedback",
+    "choice",
+    "choices",
+    "strip",
+    "check",
+    "setAction",
+    "renderTask",
+    "render",
+    "go",
+    "fmt",
+    "renderTimer",
+    "pauseTimer",
+    "tickTimer",
+    "stopPractice",
+    "tempo",
+    "tone",
+    "playAudio",
+    "line",
+    "circle",
+    "txt",
+    "bell",
+    "snowflake",
+    "draw",
+    "animationLoop"
+  ],
+  "runtime": [
+    "index.html"
+  ],
+  "changes": [
+    "Added a skip link and creator/project-notes footer.",
+    "Practice percussion defaults off; the original checkbox still enables it."
+  ],
+  "excluded": "No recording or lyrics were bundled in the source. None added. No original roster, stored learner records or external assets were found in this file."
+}

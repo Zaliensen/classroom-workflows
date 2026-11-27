@@ -1,0 +1,61 @@
+{
+  "status": "passed",
+  "canonical_version": "World Food Truck Studio, Week 3; sent July 24, 2026.",
+  "family": "Distinct from World Plate; one portfolio entry for this planning/decorating/matching project.",
+  "creator_attribution": {
+    "creator": "Zachary Halaby",
+    "role": "classroom workflow designer",
+    "basis": "User confirmation, November 26, 2026.",
+    "development": "Developed and iterated with AI coding assistance"
+  },
+  "scope": "Static privacy/IO/media checks, JavaScript syntax and simulated DOM/timer behavior tests. Browser QA recorded separately.",
+  "source_preserved": true,
+  "original_executed": false,
+  "original_embedded_media_entries": 0,
+  "public_media_files": 0,
+  "static_pattern_hits": [],
+  "javascript_syntax": [
+    {
+      "file": "game.js",
+      "passed": true
+    },
+    {
+      "file": "test_game.cjs",
+      "passed": true
+    }
+  ],
+  "behavior": {
+    "passed": true,
+    "behavior_scenarios": 18,
+    "scope": "Three countries: lesson entry, all planning choices required, decoration minimum and keyboard bounds/removal, missing/wrong food feedback, six matching deliveries, duplicate-response guard, completion and reset/transition cancellation. DOM and timers simulated; no real learner data or original app execution."
+  },
+  "storage": "None; selections and game progress stay in memory only.",
+  "limits": [
+    "No original learner data or measured outcomes.",
+    "Inherited cultural and food descriptions are simplified and not subject-matter verified.",
+    "No classroom deployment, legal/accessibility certification or full security-audit claim."
+  ],
+  "files": [
+    {
+      "name": "game.js",
+      "bytes": 19487,
+      "sha256": "722aeff45d2bc239f21c072196964ee60e08ba2cc629107ff06379349a13e24a"
+    },
+    {
+      "name": "index.html",
+      "bytes": 21769,
+      "sha256": "62e8dbb76a0d2dbd6f35fa28c9c38a2bb9147f382e448118de40f26287e8f353"
+    },
+    {
+      "name": "README.md",
+      "bytes": 5147,
+      "sha256": "3ccb00a4f3511a89efaf14cab973d5737a309438dbb14820c484668ab11a0185"
+    },
+    {
+      "name": "test_game.cjs",
+      "bytes": 4475,
+      "sha256": "3f0f57056a3144c5dcb0d7415fcfc2d618b8d04bc8c9037f69bfc5313fa8ede9"
+    }
+  ],
+  "copy_review": "2026-11-26: instructions aligned with available text/preset/keyboard controls; notice shortened; no game logic changes. JavaScript syntax rechecked; existing behavior results retained."
+}

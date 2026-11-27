@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-26",
+  "creator": "Zachary Halaby",
+  "assistance": "Developed and iterated with AI coding assistance.",
+  "selection": "One source snapshot per distinct family, selected from the latest matching Sent attachment metadata. Sent time is a version lead, not proof of global latest across all sources.",
+  "slug": "lunar-i-spy",
+  "source": "lunar_new_year_i_spy_interactive.html",
+  "sent": "2026-07-29 12:12",
+  "source_sha256": "3df355a4f80b81abca325944f24b0fa40c51afa2a89b8925f8d3628c7a037559",
+  "status": "Original hotspot application with a new scene and adapted access controls",
+  "original_function_count": 16,
+  "unchanged_functions": [
+    "svgEl",
+    "pointInRegion",
+    "regionArea",
+    "bestMatch",
+    "addRing",
+    "crossOffCard",
+    "updateProgress",
+    "showWrongRipple",
+    "boardPoint",
+    "showHint"
+  ],
+  "modified_functions": [
+    "playTone",
+    "markFound",
+    "resetGame",
+    "showWin",
+    "playVictory",
+    "launchConfetti"
+  ],
+  "runtime": [
+    "index.html",
+    "scene.svg"
+  ],
+  "changes": [
+    "Replaced the complete embedded source image with newly drawn SVG icons and reference cards; updated hotspot/card coordinates.",
+    "Added partner-assisted native buttons and duplicate-selection guard.",
+    "Sound is opt-in; decorative motion respects reduced-motion preference; response text is announced."
+  ],
+  "excluded": "The entire original embedded image. No roster, personal records, storage, remote service or media recording path was found."
+}

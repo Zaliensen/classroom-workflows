@@ -1,0 +1,103 @@
+{
+  "status": "passed",
+  "artifact_kind": "Documentation/reference collection; no runnable original application",
+  "original_source_files_preserved": 7,
+  "inventoried_members": 91,
+  "unique_html_implementations": 7,
+  "duplicate_html_members_collapsed": 2,
+  "implementation_families": 4,
+  "country_variants_in_shared_engine": 4,
+  "public_media_files": 0,
+  "public_original_html_files": 0,
+  "privacy_pattern_hits": [],
+  "extract_syntax_passed": true,
+  "extract_provenance": [
+    {
+      "function": "getLessonList",
+      "source_variant": "france-quest",
+      "matches_reviewed_source": true,
+      "normalized_sha256": "1bd22cd5c5b191796302252fa27a7ec8ed619a3d716adc8a1a7963f586e5f4ff"
+    },
+    {
+      "function": "boardCoordinates",
+      "source_variant": "france-quest",
+      "matches_reviewed_source": true,
+      "normalized_sha256": "ec2dd0a21b7652570828bf939cfba5cb6104c293701c91452f10eec1c2d82e04"
+    },
+    {
+      "function": "guidedSteps",
+      "source_variant": "japan-compass",
+      "matches_reviewed_source": true,
+      "normalized_sha256": "7939f5a26bb083e4526ac59051914bb6f90f84e1babf8c2db3730f2a9ddb0557"
+    }
+  ],
+  "extract_behavior": {
+    "passed": true,
+    "reviewed_extracts": 3,
+    "test_groups": 4,
+    "scope": "Quick/full lesson selection with eight synthetic fixtures; 40 unique bounded board coordinates; alternating serpentine direction; four guided-phase indicator states. No full original application or source data executed."
+  },
+  "creator": "Zachary Halaby; developed and iterated with AI coding assistance",
+  "limits": [
+    "Only the three generic extracts were evaluated with synthetic fixtures.",
+    "Original apps were not run, media was not decoded, remote destinations were not loaded.",
+    "No claim of full-game runtime correctness, classroom outcomes, global release chronology or legal/accessibility/security certification."
+  ],
+  "files": [
+    {
+      "name": "catalog.json",
+      "bytes": 18966,
+      "sha256": "255f8b66d48ac2a611a206fb371e7e133e9442b7ff8d1868f3529ed5f5e17b9a"
+    },
+    {
+      "name": "README.md",
+      "bytes": 5707,
+      "sha256": "50138ee7378e5ef40290265098dc6a8086c8e3e52fe501273a2217667bf16c72"
+    },
+    {
+      "name": "reference/code_reference.js.txt",
+      "bytes": 1311,
+      "sha256": "38d70aa31b1b24e9ecd1486e5596bf21efb83c0aabf0e025bdd6fdebe1361edc"
+    },
+    {
+      "name": "reference/test_reference.cjs",
+      "bytes": 1768,
+      "sha256": "4ae2794e8d4b6420e0bcf4396d29fa1075159eb29555ec188cb079657549176d"
+    },
+    {
+      "name": "variants/china-quest/README.md",
+      "bytes": 2527,
+      "sha256": "94957568c6a28d5f5e7535b02492a45f47d2a093523714b10f7317598c39615c"
+    },
+    {
+      "name": "variants/egypt-arcade/README.md",
+      "bytes": 2619,
+      "sha256": "a1b014e41155d1140646d7cb14f4233a87d496f9c377298ff5011d2958c8b8ba"
+    },
+    {
+      "name": "variants/egypt-quest/README.md",
+      "bytes": 2566,
+      "sha256": "8c8fe779f3628192d078edf3972c87d3b9ef8cfd0e84a78c5899d38b837baf2c"
+    },
+    {
+      "name": "variants/france-quest/README.md",
+      "bytes": 2626,
+      "sha256": "f245f3f547a8be07789ab427dee6fc4ec34b6c304fd9f4bf863074dc31146f11"
+    },
+    {
+      "name": "variants/japan-compass/README.md",
+      "bytes": 2637,
+      "sha256": "a29ea1f86c41e94cc98086832f44c6ebfba73cdb319afecec7009e55d46b82d5"
+    },
+    {
+      "name": "variants/japan-quest/README.md",
+      "bytes": 2623,
+      "sha256": "e5d74b8bcaa88a09ade50779ddec88b6c56f1a4c077a6fa16a00d8daa76a7687"
+    },
+    {
+      "name": "variants/spain-detective/README.md",
+      "bytes": 2653,
+      "sha256": "e0615407bb8f965f0ed2c97e6a24ab3487c139cd235f05516db0e4d1620dad90"
+    }
+  ]
+}

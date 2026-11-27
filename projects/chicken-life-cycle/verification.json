@@ -1,0 +1,78 @@
+{
+  "status": "passed",
+  "scope": "Static public-package privacy checks, JavaScript syntax, and deterministic state-logic tests. Browser interaction/visual review recorded separately.",
+  "source_original_executed": false,
+  "source_original_preserved": true,
+  "javascript_syntax": [
+    {
+      "file": "app.js",
+      "passed": true
+    },
+    {
+      "file": "lesson.js",
+      "passed": true
+    },
+    {
+      "file": "test_lesson.cjs",
+      "passed": true
+    }
+  ],
+  "behavior": {
+    "passed": true,
+    "learning_scenarios": 144,
+    "scope": "Eight stages \u00d7 six activity families \u00d7 three choice settings; incorrect responses, explicit placement, completion lock, invalid input, fresh state. No original app or learner data executed."
+  },
+  "privacy": {
+    "source_identity_value_matches": 0,
+    "forbidden_pattern_matches": 0,
+    "original_embedded_media_copied": 0,
+    "public_media_files": 0,
+    "persistent_storage_apis": 0,
+    "network_apis": 0
+  },
+  "files": [
+    {
+      "name": "app.js",
+      "bytes": 9492,
+      "sha256": "fd0cf1a1dfd65d8ceb7b7bc0c50754de8b364ec0569f81c344d1c7d6177b6ca0"
+    },
+    {
+      "name": "index.html",
+      "bytes": 3273,
+      "sha256": "ac659c279d6add2b7b1edfa05f2da3082bb02fd98eb8ab7fbea18cd7fa7b13ec"
+    },
+    {
+      "name": "lesson.js",
+      "bytes": 6185,
+      "sha256": "e7828ac6cbfa24971c1cd2bf7cd77693f3a99c8e2f62193bf6c22a5648a7aeb8"
+    },
+    {
+      "name": "README.md",
+      "bytes": 5028,
+      "sha256": "0a6957a4217676a76eaa5cde965170b47ff57a085c5715e41f110ecab3eaf83a"
+    },
+    {
+      "name": "styles.css",
+      "bytes": 5251,
+      "sha256": "7ceeb0146918182b57073244e935805b00ffa44633ae9208563d2d9aedf2bcaf"
+    },
+    {
+      "name": "test_lesson.cjs",
+      "bytes": 1700,
+      "sha256": "31361db77324f10d609ab59ef2263c468c8a06d99845911cd019c937ae144051"
+    }
+  ],
+  "limits": [
+    "No actual learner data is included.",
+    "No recovered original script was executed.",
+    "This is a newly implemented original-derived demonstration, prepared with AI assistance.",
+    "These checks are not field testing, an educational outcome study, a full security audit, or legal/accessibility certification."
+  ],
+  "creator_attribution": {
+    "creator": "Zachary Halaby",
+    "basis": "User confirmation, November 26, 2026.",
+    "development": "Developed and iterated with AI coding assistance",
+    "limits": "Does not claim sole manual coding, verified classroom outcomes, or original media rights",
+    "role": "classroom workflow designer"
+  }
+}

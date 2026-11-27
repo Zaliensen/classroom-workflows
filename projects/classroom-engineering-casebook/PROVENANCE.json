@@ -1,0 +1,108 @@
+{
+  "sources": [
+    {
+      "family": "pyramid-of-ra",
+      "source_file": "Pyramid_of_Ra_Step2_Integrated.zip",
+      "sent_at": "2026-07-20 13:26",
+      "sha256": "acc9be7ed0901ee7b61e92dfbdf1a820e7fc7eb95836bd33ccf64fd5454ec57a",
+      "treatment": "documentation and explicitly identified generic excerpts only"
+    },
+    {
+      "family": "madrid-word-rescue",
+      "source_file": "Madrid_Wild_Word_Rescue_DIALOGUE_TIMED_EDITION.zip",
+      "sent_at": "2026-07-15 07:42",
+      "sha256": "19511609ee7f70b34f303a441284e34c8e6f23aad03ca1585da94d2a1620d363",
+      "treatment": "documentation and explicitly identified generic excerpts only"
+    },
+    {
+      "family": "madrid-arena",
+      "source_file": "START_Madrid_Arena_Challenge_V2.html",
+      "sent_at": "2026-07-20 08:29",
+      "sha256": "132bca7c3c548b8ed0cbb2b8b2966f1a5b4f43088102b54793ce2a04a0d89488",
+      "treatment": "documentation and explicitly identified generic excerpts only"
+    },
+    {
+      "family": "china-observation",
+      "source_file": "china_observation_mini_lesson_activity_v5_quiz_music-1.html",
+      "sent_at": "2026-07-15 09:49",
+      "sha256": "85959e7c0f1711b473227c914b2e545e469b3e2aae8a00229862b03b814c721f",
+      "treatment": "documentation and explicitly identified generic excerpts only"
+    },
+    {
+      "family": "japan-literacy",
+      "source_file": "japan_literacy_team_activity_v2_trace_continue.html",
+      "sent_at": "2026-07-14 12:57",
+      "sha256": "1ad6128bca2b24346da13a096deca7c24dfd9c9ebc469b7e8dc5961e35b184d3",
+      "treatment": "documentation and explicitly identified generic excerpts only"
+    },
+    {
+      "family": "literacy-chase",
+      "source_file": "tom_jerry_end_of_year_literacy_chase_clips.html",
+      "sent_at": "2026-06-24 09:15",
+      "sha256": "ee6e465c52ac0727d54c8de6be8a1530e7cdad7743b4ee22b0a39d33624d0fba",
+      "treatment": "documentation and explicitly identified generic excerpts only"
+    },
+    {
+      "family": "humpty-literacy",
+      "source_file": "humpty_last_day_literacy_adventure_v2.html",
+      "sent_at": "2026-06-23 09:32",
+      "sha256": "1e3468f8f12493b412e1ebc3a729a75ab882d141db7609a7f8b4215c65af4104",
+      "treatment": "documentation and explicitly identified generic excerpts only"
+    },
+    {
+      "family": "super-dad-letter",
+      "source_file": "super_dad_letter_mission_v5_starfall_celebrations-1.html",
+      "sent_at": "2026-06-17 10:23",
+      "sha256": "dea48acac73e662959c4cc1adad3a798a8a3237574d3b771e35e5270a7b0fe75",
+      "treatment": "documentation and explicitly identified generic excerpts only"
+    },
+    {
+      "family": "preposition-adventure",
+      "source_file": "riley_preposition_adventure_completed_final_v7.html",
+      "sent_at": "2026-06-09 10:23",
+      "sha256": "7a0a7658e07f3282eb0759ba51837b25fdfe6fe5607799ffec48c06905ef8be4",
+      "treatment": "documentation and explicitly identified generic excerpts only"
+    },
+    {
+      "family": "food-mini-lesson",
+      "source_file": "Egypt_Spain_Food_Mini_Lesson.zip",
+      "sent_at": "2026-07-22 08:48",
+      "sha256": "3e92101876c555cabded54b0794e1b6e71ce8819f40c51abd41a8c4805ed5368",
+      "treatment": "documentation and explicitly identified generic excerpts only"
+    }
+  ],
+  "exact_function_excerpts": [
+    {
+      "family": "pyramid-of-ra",
+      "function": "findPath",
+      "sha256": "267916815429e212e365d6614109d1e82f6a8706d846819f7a0e08588e30f4bb"
+    },
+    {
+      "family": "madrid-word-rescue",
+      "function": "dialogueDelayFor",
+      "sha256": "f2e942db943e5760ba240e6e381ea48b8741662fd77513c77e848a4835835443"
+    },
+    {
+      "family": "super-dad-letter",
+      "function": "activityMode",
+      "sha256": "801fe1f4d1c7d385aca1befb886d505257b73f564138265fbba9bda0d0a84cee"
+    },
+    {
+      "family": "super-dad-letter",
+      "function": "chunkSentence",
+      "sha256": "b60bf365b8f6fe511c3ca16d68504f9f9cb79572ad062a123fd5df41658673e5"
+    },
+    {
+      "family": "literacy-chase",
+      "function": "pickMode",
+      "sha256": "9fa7c40a146959bca88d42d00651a948dfc736dcd99abf92e8fa0b4524d8c352"
+    },
+    {
+      "family": "preposition-adventure",
+      "function": "activityFor",
+      "sha256": "791943f73eff99073f0ba7276fc352d208754bbd3bf50717aa47c25f53d90796"
+    }
+  ],
+  "new_code": "factory wrappers, fictional inputs, test harness and documentation",
+  "original_full_apps_executed": false
+}

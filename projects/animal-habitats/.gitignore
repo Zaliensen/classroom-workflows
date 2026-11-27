@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+private/
+quarantine/
+*.zip
+*.mp3
+*.mp4
+*.webp
+*.png
+*.jpg
+# Ignore patterns are not a substitute for reviewing staged files.

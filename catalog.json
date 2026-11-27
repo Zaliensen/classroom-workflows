@@ -1,0 +1,124 @@
+{
+  "date": "2026-11-26",
+  "creator": "Zachary Halaby",
+  "credit": "Creator and classroom workflow designer. Developed and iterated with AI coding assistance.",
+  "selection_rule": "Latest observed version per distinct family, checked against source structure and later Library copies. A sent date or filename alone does not prove the globally latest build.",
+  "recovered_artifacts": 39,
+  "outlook_downloads": 30,
+  "outlook_visible_attachment_records": 189,
+  "tentative_filename_groups": 34,
+  "packages": [
+    {
+      "slug": "lesson-evidence-workflow",
+      "name": "Lesson Evidence Workflow",
+      "treatment": "Reduced source-derived demo",
+      "selection": "Mother Hen + Jungle Book; related evidence functions grouped together.",
+      "evidence": "First response versus retry; access support versus answer help; unknown observations and condition-aware comparisons."
+    },
+    {
+      "slug": "animal-habitats",
+      "name": "Animal Habitats",
+      "treatment": "Reduced source-derived demo",
+      "selection": "Library archive retained after comparison with November 18 Sent copy; later Library context and additional word-audio implementation.",
+      "evidence": "Passage, vocabulary and word-building tasks with adjustable answer fields and teacher pacing."
+    },
+    {
+      "slug": "classroom-reading-studio",
+      "name": "Classroom Reading Studio",
+      "treatment": "Reduced source-derived demo",
+      "selection": "Chrome Audio Fixed Library package selected over earlier November 17 Sent branch.",
+      "evidence": "Printed word inspection, manual scanning and explicit supported completion."
+    },
+    {
+      "slug": "chicken-life-cycle",
+      "name": "Chicken Life Cycle",
+      "treatment": "Reconstructed demo",
+      "selection": "Corrected Word Audio source; November 19 Sent record corroborates the selected family.",
+      "evidence": "Eight stages and six activity types with one-, two- or three-choice participation."
+    },
+    {
+      "slug": "world-plate",
+      "name": "World Plate",
+      "treatment": "Cleaned original-code demo",
+      "selection": "July 23 Stable Characters/Table Fix Sent archive supersedes earlier OneDrive reset-game archive.",
+      "evidence": "Restaurant setup, recipes, prices, customer service and state transitions; original assets replaced."
+    },
+    {
+      "slug": "world-food-truck",
+      "name": "World Food Truck",
+      "treatment": "Cleaned original-code demo",
+      "selection": "July 24 Sent package; a distinct planning and delivery engine.",
+      "evidence": "Choose, learn, plan, decorate, review and deliver across three country configurations."
+    },
+    {
+      "slug": "world-literacy-board",
+      "name": "World Literacy Board",
+      "treatment": "Cleaned original-code demo",
+      "selection": "July 29 V15 Map Path Sent archive.",
+      "evidence": "Configurable board-game progress, literacy activities and teacher-controlled turns."
+    },
+    {
+      "slug": "lunar-i-spy",
+      "name": "Lunar I Spy",
+      "treatment": "Cleaned original-code demo",
+      "selection": "July 29 Sent HTML.",
+      "evidence": "Hotspots, hints and progress tracking with a newly drawn scene."
+    },
+    {
+      "slug": "music-literacy-activity",
+      "name": "Music Literacy Activity",
+      "treatment": "Cleaned original-code demo",
+      "selection": "September 29 Sent HTML.",
+      "evidence": "Teacher-paced music/literacy activities and procedural visual feedback."
+    },
+    {
+      "slug": "letter-music-literacy",
+      "name": "Letter and Music Literacy",
+      "treatment": "Source reference",
+      "selection": "October 6 Letter Crew and Missing Music branches share 36 exact function bodies; one family.",
+      "evidence": "Reusable activity builders and evidence controls; reviewed extracts, not the original media-heavy apps."
+    },
+    {
+      "slug": "teddy-book-adventure",
+      "name": "Teddy Book Adventure",
+      "treatment": "Source reference",
+      "selection": "September 28 latest observed Sent version.",
+      "evidence": "Word/spelling, placement and sorting workflow; reviewed generic code only."
+    },
+    {
+      "slug": "teddy-sequence-party",
+      "name": "Teddy Sequence Party",
+      "treatment": "Source reference",
+      "selection": "September 25 latest observed Sent version; distinct from Teddy Book.",
+      "evidence": "Timed first/next/last activity loop; reviewed generic code only."
+    },
+    {
+      "slug": "classroom-workflow-case-studies",
+      "name": "Classroom Workflow Case Studies",
+      "treatment": "Documentation",
+      "selection": "All About Me Library version retains support-confirmation changes absent from October 29 Sent snapshot; Letter Crew points to the consolidated family.",
+      "evidence": "First-answer preservation, support confirmation and comparison conditions."
+    },
+    {
+      "slug": "country-literacy-quests",
+      "name": "Country Literacy Quests",
+      "treatment": "Source reference collection",
+      "selection": "Seven latest observed Sent variants grouped into four implementations; duplicate START/Editable copies collapsed.",
+      "evidence": "One reusable board-quest engine plus separate arcade, detective and compass workflows."
+    },
+    {
+      "slug": "classroom-engineering-casebook",
+      "name": "Classroom Engineering Casebook",
+      "treatment": "Source reference collection",
+      "selection": "Ten selected Sent activities; related end-of-year branches documented together.",
+      "evidence": "Pathfinding, dialogue timing, question variety, staged lessons, tracing progression and exact-match checks."
+    },
+    {
+      "slug": "summer-literacy",
+      "name": "Summer Literacy",
+      "treatment": "Documentation",
+      "selection": "July 10 v32 Sent source; complex layered patches kept private.",
+      "evidence": "Task queues and adaptive activity generation; publication would require coordinated capture/logging/media refactoring."
+    }
+  ]
+}

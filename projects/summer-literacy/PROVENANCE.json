@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-26",
+  "creator": "Zachary Halaby",
+  "assistance": "Developed and iterated with AI coding assistance.",
+  "source": "week1_summer_literacy_smartboard_game_v32_no_wrong_visuals-1.html",
+  "sha256": "7e9b0049db47d5acb638edbaa1d802552e98f6f05467c589ba750675714899eb",
+  "sent_time_lead": "2026-07-10 08:46",
+  "status": "Documentation only; original source not distributed or executed",
+  "runtime": [],
+  "observations": {
+    "script_blocks": 6,
+    "buildTurnQueue_declarations_in_first_script": 7,
+    "makeTask_declarations_in_first_script": 6
+  },
+  "selection_limit": "Latest matching attachment from a bounded Sent Items search; not proof of latest across all locations."
+}

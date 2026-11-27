@@ -1,0 +1,16 @@
+const assert=require('node:assert/strict');
+const x=require('./source-excerpts.cjs');
+const route=x.createPathfinder([[0,1,0],[0,1,0],[0,0,0]]);
+assert.deepEqual(route(0,0,2,0),[{x:0,y:1},{x:0,y:2},{x:1,y:2},{x:2,y:2},{x:2,y:1},{x:2,y:0}]);
+assert.deepEqual(route(0,0,9,9),[]);
+assert.deepEqual(x.createPathfinder([[0,1,0],[1,1,1],[0,1,0]])(0,0,2,2),[]);
+assert.deepEqual(x.createPathfinder([[0,0],[0,1]])(0,0,1,1),[{x:0,y:1}]);
+assert.equal(x.dialogueDelayFor('a short line'),2500);
+assert.equal(x.dialogueDelayFor('one two three four five six seven eight nine ten'),5200);
+assert.equal(x.activityMode('low',0,0),'mailbox');
+assert.equal(x.activityMode('advanced',0,0),'typeFocus');
+assert.equal(x.activityMode('low',8,0),'mailbox');
+assert.deepEqual(x.chunkSentence('Read this sentence.'),['Read this','sentence .']);
+const chase=x.createChaseSelector();assert.notEqual(chase('low',0,0),chase('low',0,0));
+const prep=x.createPrepositionSelector();assert.notEqual(prep('low',0,0),prep('low',0,0));
+console.log('12 excerpt behavior checks passed. Original applications were not executed.');
