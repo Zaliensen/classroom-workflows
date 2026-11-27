@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-26",
+  "date": "2026-11-27",
   "creator": "Zachary Halaby",
   "credit": "Creator and classroom workflow designer. Developed and iterated with AI coding assistance.",
   "selection_rule": "Latest observed version per distinct family, checked against source structure and later Library copies. A sent date or filename alone does not prove the globally latest build.",
@@ -13,7 +13,8 @@
       "name": "Lesson Evidence Workflow",
       "treatment": "Reduced source-derived demo",
       "selection": "Mother Hen + Jungle Book; related evidence functions grouped together.",
-      "evidence": "First response versus retry; access support versus answer help; unknown observations and condition-aware comparisons."
+      "evidence": "First response versus retry; access support versus answer help; unknown observations and condition-aware comparisons.",
+      "presentation_label": "Literacy Instruction and Response Tracking"
     },
     {
       "slug": "animal-habitats",
@@ -48,7 +49,8 @@
       "name": "World Food Truck",
       "treatment": "Cleaned original-code demo",
       "selection": "July 24 Sent package; a distinct planning and delivery engine.",
-      "evidence": "Choose, learn, plan, decorate, review and deliver across three country configurations."
+      "evidence": "Choose, learn, plan, decorate, review and deliver across three country configurations.",
+      "presentation_label": "Interactive Learning and Task Sequencing"
     },
     {
       "slug": "world-literacy-board",
@@ -119,6 +121,25 @@
       "treatment": "Documentation",
       "selection": "July 10 v32 Sent source; complex layered patches kept private.",
       "evidence": "Task queues and adaptive activity generation; publication would require coordinated capture/logging/media refactoring."
+    },
+    {
+      "slug": "storybook-theater",
+      "name": "Accessible Storybook Generator and Theater",
+      "treatment": "Work in progress — original-derived React source with local review mode",
+      "selection": "Recovered working application; media-free publication snapshot with fictional identity and local deterministic composition.",
+      "evidence": "Story choices feed structured book pages and synchronized text playback; generated wording, illustrated integration and device validation remain ongoing work."
+    },
+    {
+      "slug": "classroom-data-reports",
+      "name": "Classroom Workflow Reporting",
+      "presentation_label": "Synthetic Operational Reporting",
+      "treatment": "Reproducible wholly synthetic report",
+      "selection": "Newly authored deterministic fixture, Python generator and tests; no historical student data used.",
+      "evidence": "Explicit denominators, zero and missing values, recorded coverage and fresh byte-for-byte reproduction."
     }
-  ]
+  ],
+  "recovery_inventory_date": "2026-11-26",
+  "recovery_inventory_note": "Recovery/Outlook counts describe the earlier attachment review. The current public collection also includes Storybook source and a newly created synthetic reporting package.",
+  "primary_classroom_interface": "Smartboard touch; keyboard controls are an unused backup.",
+  "package_count": 18
 }

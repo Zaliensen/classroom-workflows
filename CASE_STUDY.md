@@ -2,7 +2,9 @@
 
 **Zachary Halaby — creator and classroom workflow designer.** Developed and iterated with AI coding assistance.
 
-A teacher needs to decide what to teach or support next. A single “correct” score is insufficient when it hides an initial mistake, a retry, an answer cue or an unobserved response. I designed the evidence workflows in Mother Hen and Jungle Book to keep those distinctions visible. This public demonstration isolates the shared rules using invented scenarios.
+A teacher needs to decide what to teach or support next. A single “correct” score is insufficient when it hides an initial mistake, a retry, an answer cue or an unobserved response. I designed response-tracking workflows across related literacy activities to keep those distinctions visible. This public demonstration isolates the shared rules using invented scenarios; the technical provenance identifies the original projects.
+
+The classroom activities are used on a Smartboard. Touch controls, readable feedback and teacher-controlled progression are the primary interaction concerns; keyboard controls are an unused backup. The public review interface makes the evidence rules inspectable, with large controls for changing the invented scenarios.
 
 ## Start with the decision
 
@@ -38,7 +40,11 @@ The public version omits the full lesson experience and original reporting integ
 
 ## Evidence available now
 
-Seven Node checks cover the selected evidence rules and edge cases. Nine browser checks cover representative paths, keyboard operation, narrow layout and the absence of persistence or external requests. The repository records their scope. These checks establish behavior in the reviewed demonstration; they do not establish learning gains, real adoption or compatibility with every assistive device.
+During the November 27, 2026 maintenance review, I clarified that the classroom activities run on a Smartboard and keyboard controls are an unused backup. That requirement shifted the review toward touch targets, repeat taps, canceled gestures and visible progression. Browser touch checks found that a rapid second tap could select a newly drawn letter, and a canceled decoration drag could continue moving. AI-assisted fixes added a short answer-settling guard and explicit pointer-cancellation handling. The evidence-review interface also received larger labeled checkbox targets.
+
+The resulting checks verify those software behaviors with invented content. They do not represent a study with students or a physical Smartboard trial. This is a documented recent maintenance decision, distinct from the historical classroom work.
+
+The [collection verification guide](VERIFYING.md) documents the executable checks. Project notes record the scope of the rule tests and browser/pointer review, including state transitions, narrow layouts and data boundaries. Keyboard checks cover the backup path. Software checks are separate from testing on a physical Smartboard and do not establish learning gains or compatibility with every assistive device.
 
 ## How I would evaluate a rollout
 
@@ -48,6 +54,6 @@ For an institutionally authorized pilot, define access, retention, review and co
 
 ## A contrasting workflow
 
-[World Food Truck](projects/world-food-truck/README.md) shows a different design problem: guiding a participant through choices, planning, decoration, review and delivery. Its public version includes keyboard controls and protects against duplicate actions and stale delayed transitions. Together, the projects show both the meaning of an observation and the sequence needed to complete a task.
+[World Food Truck](projects/world-food-truck/README.md), presented as Interactive Learning and Task Sequencing, shows a different design problem: guiding a participant through choices, planning, decoration, review and delivery. Its public version uses touch/pointer controls and protects against duplicate actions and stale delayed transitions. Together, the projects show both the meaning of an observation and the sequence needed to complete a task. The [synthetic operational report](projects/classroom-data-reports/README.md) adds a reproducible example of explicit denominators and missing-data handling.
 
 Original learner records and lesson media are excluded. This case brief documents design and verified demonstration behavior; historical outcomes remain unclaimed.

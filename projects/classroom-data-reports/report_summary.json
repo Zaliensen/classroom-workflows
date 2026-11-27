@@ -1,0 +1,13 @@
+{
+  "synthetic": true,
+  "recorded_rows": 10,
+  "expected_reporting_rows": 11,
+  "not_recorded_rows": 1,
+  "not_applicable_rows": 1,
+  "reporting_coverage": 0.9090909090909091,
+  "known_planned_jobs": 141,
+  "known_completed_jobs": 127,
+  "completion_rate_on_recorded_rows": 0.900709219858156,
+  "rows_missing_duration": 1,
+  "known_minutes_logged": 464
+}

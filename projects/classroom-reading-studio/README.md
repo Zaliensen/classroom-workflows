@@ -30,6 +30,7 @@ With an existing Node.js installation:
 
 ```text
 node tests/test-core.cjs
+node tests/test-interactions.cjs
 ```
 
 This requires only Node's standard library. Core and browser checks verify the choices, sequencing, support flags, manual scanning, completion/reset and direct file operation. See [VALIDATION.md](VALIDATION.md).
@@ -37,3 +38,9 @@ This requires only Node's standard library. Core and browser checks verify the c
 The project demonstrates Zachary Halaby's interface and classroom workflow design, including operational tradeoffs and separation of modeled versus unsupported responses. These source and demo checks do not establish real deployment, learning outcomes, accessibility certification or student-privacy compliance. The new preparation work is also AI-assisted. Third-party media are excluded, and a project software license has not yet been selected.
 
 [PRIVACY.md](PRIVACY.md) and [LICENSE_STATUS.md](LICENSE_STATUS.md) describe the release boundary. This reviewed public demonstration excludes the original application and learner records.
+
+## Touch interaction review — November 27, 2026
+
+The primary interaction is tapping large choices on a classroom board; keyboard controls remain a backup. A reproduced rapid double tap could act on a new letter after the choice field changed. The demo now allows a 300 ms settling interval between accepted answers, so a second tap in that burst does not submit the newly positioned choice. A deliberate next tap works after that interval. Next activity remains teacher-paced, with no automatic advance. Wrong answers keep backup keyboard focus on the same choice after redraw.
+
+The new interaction regression test checks the rapid-tap guard, wrong-answer focus, later deliberate input and reset readiness. Local touch-enabled Chrome checks covered retries/model support, a complete nine-activity route, repeated Next taps, reset, larger text and a narrow layout. These are browser simulations, not testing on actual Smartboard hardware or a claim of classroom/accessibility validation.

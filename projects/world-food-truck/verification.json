@@ -26,8 +26,8 @@
   ],
   "behavior": {
     "passed": true,
-    "behavior_scenarios": 18,
-    "scope": "Three countries: lesson entry, all planning choices required, decoration minimum and keyboard bounds/removal, missing/wrong food feedback, six matching deliveries, duplicate-response guard, completion and reset/transition cancellation. DOM and timers simulated; no real learner data or original app execution."
+    "behavior_scenarios": 21,
+    "scope": "Three countries: required planning/decorations, keyboard movement, pointer identity/cancel/lost-capture/removal, delivery retry/duplicate/completion guards, reset cancellation. DOM and timers simulated."
   },
   "storage": "None; selections and game progress stay in memory only.",
   "limits": [
@@ -38,8 +38,8 @@
   "files": [
     {
       "name": "game.js",
-      "bytes": 19487,
-      "sha256": "722aeff45d2bc239f21c072196964ee60e08ba2cc629107ff06379349a13e24a"
+      "bytes": 20463,
+      "sha256": "dfb7fece8611887aa40f9cca5a7ec930961514f66d03650e7bbf50ab327c52a6"
     },
     {
       "name": "index.html",
@@ -48,14 +48,23 @@
     },
     {
       "name": "README.md",
-      "bytes": 5147,
-      "sha256": "3ccb00a4f3511a89efaf14cab973d5737a309438dbb14820c484668ab11a0185"
+      "bytes": 6231,
+      "sha256": "ee33546546434e348d27fbb6f918528f5ca7cc117bb03be19c875dc611c82f30"
     },
     {
       "name": "test_game.cjs",
-      "bytes": 4475,
-      "sha256": "3f0f57056a3144c5dcb0d7415fcfc2d618b8d04bc8c9037f69bfc5313fa8ede9"
+      "bytes": 5568,
+      "sha256": "8d161ca6c618f2b78b9d94d693aea716157fc01bf2e7536f4114f600ae364d91"
     }
   ],
-  "copy_review": "2026-11-26: instructions aligned with available text/preset/keyboard controls; notice shortened; no game logic changes. JavaScript syntax rechecked; existing behavior results retained."
+  "copy_review": "2026-11-26: instructions aligned with available text/preset/keyboard controls; notice shortened; no game logic changes. JavaScript syntax rechecked; existing behavior results retained.",
+  "touch_follow_up": {
+    "date": "2026-11-27",
+    "changes": [
+      "Canceled/lost-capture drag cleanup and pointer identity guard",
+      "Safe removal during drag",
+      "Backup stage and selected-control focus"
+    ],
+    "browser_scope": "Touch-enabled local Chrome: setup/decorations, canceled drag, delivery retry, six correct deliveries, repeated customer taps, reset during pending transition. No actual Smartboard hardware tested."
+  }
 }

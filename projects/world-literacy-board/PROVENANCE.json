@@ -101,5 +101,25 @@
     "Replaced external video launch with an offline teacher-led pause; sound/music default off.",
     "Guarded repeated passport awards and pending movement; corrected arcade distractor classification; preserved native keyboard Space on controls."
   ],
-  "excluded": "All 28 original media assets, original name defaults and external video URLs. No persistent storage or record export is present."
+  "excluded": "All 28 original media assets, original name defaults and external video URLs. No persistent storage or record export is present.",
+  "function_comparison_scope": "The unchanged/modified function lists record the initial November 26 preparation. Subsequent public fixes are identified separately below; the lists are not a current function-equivalence audit.",
+  "subsequent_public_changes": [
+    {
+      "date": "2026-11-27",
+      "modified_functions": [
+        "rollDice",
+        "openActivity",
+        "celebrate",
+        "openSetup",
+        "saveSetup"
+      ],
+      "new_functions": [
+        "cancelCelebration",
+        "finishCelebration",
+        "cancelSetup"
+      ],
+      "change": "Bonus celebration owns one turn advance. A versioned, cancellable timer blocks dice activation until completion; opening settings settles the awarded turn once, and saving resets without stale callbacks.",
+      "regression_test": "test_game.cjs"
+    }
+  ]
 }

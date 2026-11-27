@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+raw-data/
+real-records/
+# Ignore patterns are not a privacy safeguard; never copy real records here.

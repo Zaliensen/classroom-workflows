@@ -1,0 +1,41 @@
+name: Storybook WIP verification
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'projects/storybook-theater/**'
+      - '.github/workflows/storybook.yml'
+  pull_request:
+    paths:
+      - 'projects/storybook-theater/**'
+      - '.github/workflows/storybook.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  storybook:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: projects/storybook-theater
+    env:
+      STORY_AUTHOR_ENABLE_HOSTED: '0'
+      VITE_STORY_AUTHOR_MODE: 'local'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Install locked dependencies without lifecycle scripts
+        run: npm ci --ignore-scripts
+      - name: Test local review and mocked broker contracts
+        run: npm test
+      - name: Build the local review application
+        run: npm run build

@@ -49,3 +49,9 @@ The retained classifier is a prototype rule, not a validated measure of learning
 This shared-core case study is part of the consolidated classroom-workflows repository. Related lessons are grouped so their shared implementation is visible. Animal Habitats/Chicken and the earlier React Story App should remain separately identified until their source and runtime differences are reviewed; related instructional goals do not prove interchangeable code.
 
 Zachary Halaby has confirmed ownership of the classroom projects and their workflow design. Development and this reduced demonstration were AI-assisted; that credit does not claim sole manual coding or measured classroom outcomes. A project software license remains to be selected. Third-party lesson media are separate from project ownership and remain excluded. Keep the complete original applications in private quarantine. Original archives remain unchanged and private. This reviewed demonstration and its documentation are published in the classroom-workflows collection.
+
+## Touch interaction review — November 27, 2026
+
+The whole labelled checkbox row is now a minimum 48 px high tap target, matching the large preset buttons and selectors. Tapping the label area toggles explicit confirmation without changing the underlying evidence rules. Repeated preset taps remain idempotent; there is no automatic advance or response timer.
+
+All seven evidence-rule tests still pass. A local touch-enabled Chrome check verified preset changes, preserved first-versus-eventual outcomes, tapping the full confirmation row, changed-condition feedback and a narrow layout. No actual Smartboard hardware, classroom outcomes or assistive-device conformance was tested.

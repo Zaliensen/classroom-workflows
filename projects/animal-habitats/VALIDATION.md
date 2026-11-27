@@ -9,3 +9,9 @@ Additional local Playwright checks passed for both packages: choice resizing; sh
 Static checks found no original identity matches, embedded media data URI, long base64 payload, private absolute path or media file in the clean package. This is a bounded check of these files, not a general de-identification proof.
 
 Limits: only local Chrome was tested; no screen reader, assistive hardware, student session, learning study, full accessibility audit or production deployment was tested. The original media-based experience is not restored.
+
+## November 27, 2026 follow-up
+
+Both 27-combination core suites still pass. `node tests/test-interactions.cjs` adds checks for a reproduced rapid-tap redraw defect, backup focus after a wrong answer, deliberate input after the 300 ms settling interval, and reset clearing the input guard. The guard changes only acceptance timing in the demo shell; the recovered helper functions and lesson data remain unchanged.
+
+Touch-enabled local Chrome checks exercised the complete nine-activity route, model/retry support labeling, repeated taps, teacher-paced Next, reset and larger-text/narrow layouts. No browser errors, external requests or storage writes occurred in the checked routes. Actual Smartboard hardware, multi-user classroom interaction, screen readers and assistive devices were not tested.

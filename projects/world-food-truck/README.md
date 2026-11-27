@@ -30,7 +30,7 @@ This is a concrete example of turning a classroom activity into a guided softwar
 4. Review the design, then start deliveries. Select a food, then the customer who requested it. Try a mismatch to see the retry feedback.
 5. Complete six correct deliveries over two rounds, then reset to try another country.
 
-Tab / Shift+Tab moves between controls; Enter or Space activates native buttons. During deliveries, 1 / 2 / 3 selects a food. Decoration movement uses arrow keys. Music is opt-in with the Music button and depends on browser audio support. The original activity still uses short animated transitions and timed hints. Full screen-reader, switch-device, mobile and classroom usability review remains outstanding; this is not an accessibility-conformance claim.
+Tab / Shift+Tab moves between controls; Enter or Space activates native buttons. During deliveries, 1 / 2 / 3 selects a food. Decoration movement uses arrow keys. Music is opt-in with the Music button and depends on browser audio support. The original activity still uses short animated transitions and timed hints; rounds advance automatically after all three orders are served. Full screen-reader, switch-device, mobile and classroom usability review remains outstanding; this is not an accessibility-conformance claim.
 
 ## Validation and limitations
 
@@ -46,3 +46,9 @@ Food and cultural descriptions are inherited, simplified activity content and ha
 - `game.js`: activity logic, preset content and documented preparation fixes.
 - `test_game.cjs`: local behavioral tests using Node's built-in modules.
 - `verification.json`: scoped validation results.
+
+## Touch interaction review — November 27, 2026
+
+Board taps and drags are the primary interaction; keyboard commands remain a backup. A reproduced canceled-drag defect allowed later pointer movement to keep moving a decoration. Dragging now tracks one pointer and ends on release, cancellation or lost capture. It also tolerates a decoration being removed during a drag and ignores another pointer's movement. Stage headings, planning choices and food selections receive stable backup keyboard focus after redraw without scrolling the touch target away.
+
+The standard-library test now covers 21 scenarios across all three countries, including pointer cancellation, lost capture, pointer identity and removal during drag. Local touch-enabled Chrome checks covered setup/decorating, a canceled drag, missing/wrong delivery choices, all six deliveries, duplicate customer taps and Reset during a pending round transition. These tests simulate browser touch/pointer input; actual Smartboard hardware and classroom use were not tested.

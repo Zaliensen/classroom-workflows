@@ -1,0 +1,15 @@
+{
+  "description": "Public runtime files whose copies in the portfolio must match this repository. Storybook is a separate local-build WIP; reference packages have no browser runtime.",
+  "projects": [
+    {"slug": "lesson-evidence-workflow", "files": ["index.html", "app.js", "evidence-core.js", "styles.css"], "portfolioLinks": {"README.md": "../../projects/lesson-evidence-workflow.html", "PROVENANCE.json": "../../projects/lesson-evidence-workflow/PROVENANCE.html"}},
+    {"slug": "animal-habitats", "files": ["index.html", "app.js", "lesson-data.js", "source-core.js", "styles.css"], "portfolioLinks": {"README.md": "../../projects/animal-habitats.html", "PROVENANCE.md": "../../projects/animal-habitats/PROVENANCE.html", "PRIVACY.md": "../../projects/animal-habitats/PRIVACY.html"}},
+    {"slug": "classroom-reading-studio", "files": ["index.html", "app.js", "lesson-data.js", "source-core.js", "styles.css"], "portfolioLinks": {"README.md": "../../projects/classroom-reading-studio.html", "PROVENANCE.md": "../../projects/classroom-reading-studio/PROVENANCE.html", "PRIVACY.md": "../../projects/classroom-reading-studio/PRIVACY.html"}},
+    {"slug": "chicken-life-cycle", "files": ["index.html", "app.js", "lesson.js", "styles.css"]},
+    {"slug": "world-plate", "files": ["index.html", "game.js", "assets.js"], "directories": [{"path": "assets", "extension": ".svg"}]},
+    {"slug": "world-food-truck", "files": ["index.html", "game.js"]},
+    {"slug": "world-literacy-board", "files": ["index.html"], "directories": [{"path": "assets", "extension": ".svg"}], "portfolioLinks": {"README.md": "../../projects/world-literacy-board.html"}},
+    {"slug": "lunar-i-spy", "files": ["index.html", "scene.svg"], "portfolioLinks": {"README.md": "../../projects/lunar-i-spy.html"}},
+    {"slug": "music-literacy-activity", "files": ["index.html"], "portfolioLinks": {"README.md": "../../projects/music-literacy-activity.html"}},
+    {"slug": "classroom-data-reports", "files": ["report.html"], "portfolioLinks": {"README.md": "../../projects/classroom-data-reports.html", "DATA_DICTIONARY.md": "../../projects/classroom-data-reports/DATA_DICTIONARY.html", "PRIVACY.md": "../../projects/classroom-data-reports/PRIVACY.html"}}
+  ]
+}

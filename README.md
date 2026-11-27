@@ -4,11 +4,13 @@ I design classroom software around the way students participate and the decision
 
 **Creator and classroom workflow designer: Zachary Halaby.** Developed and iterated with AI coding assistance. My portfolio emphasizes the classroom needs, interaction choices, adaptations and iteration behind the tools. See each project for retained source, reconstruction details and validation.
 
+Classroom activities are designed for Smartboard touch interaction; keyboard controls are an unused backup. Public demos use fictional content and software checks are recorded separately from real-device classroom validation.
+
 ## Review the work in five minutes
 
 1. Read the [workflow case brief](CASE_STUDY.md): the user decision, data definitions, tradeoffs, verification and proposed rollout.
 2. [Try the evidence demonstration](https://zaliensen.github.io/demos/lesson-evidence-workflow/index.html): compare a retry, an access adaptation and an answer cue.
-3. Inspect [World Food Truck](projects/world-food-truck/README.md) for a contrasting guided workflow and [the full portfolio](https://zaliensen.github.io/) for the synthetic reporting example.
+3. Inspect [World Food Truck](projects/world-food-truck/README.md) for guided task sequencing, then [reproduce the synthetic operational report](projects/classroom-data-reports/README.md). The [portfolio](https://zaliensen.github.io/) follows the same three-case reading path.
 
 The collection demonstrates workflow design, data interpretation and technical investigation. Its public examples do not claim production deployments or measured classroom outcomes.
 
@@ -23,10 +25,11 @@ The collection demonstrates workflow design, data interpretation and technical i
 
 ## Collection
 
-Nine packages provide standalone demos, one contains a React application with a local review mode, and seven contain documentation or reviewed code references. Shared themes and versions are grouped instead of presented as separate completed applications.
+Nine packages provide standalone activity demos, one contains a React application with a local review mode, one contains a reproducible synthetic report, and seven contain documentation or reviewed code references. Shared themes and versions are grouped instead of presented as separate completed applications.
 
 | Project | Treatment | Evidence |
 | --- | --- | --- |
+| [Classroom Workflow Reporting](projects/classroom-data-reports/README.md) | Reproducible synthetic report | Invented operational data, explicit denominators, missingness and a deterministic Python generator with tests. |
 | [Accessible Storybook Generator and Theater](projects/storybook-theater/README.md) | **Work in progress** — original-derived React source with a local review mode | Structured story choices, book composition and shared playback data; original artwork and hosted AI are excluded from the default review experience. |
 | [Lesson Evidence Workflow](projects/lesson-evidence-workflow/README.md) | Reduced source-derived demo | First response versus retry; access support versus answer help; unknown observations and condition-aware comparisons. |
 | [Animal Habitats](projects/animal-habitats/README.md) | Reduced source-derived demo | Passage, vocabulary and word-building tasks with adjustable answer fields and teacher pacing. |
@@ -46,6 +49,9 @@ Nine packages provide standalone demos, one contains a React application with a 
 | [Summer Literacy](projects/summer-literacy/README.md) | Documentation | Task queues and adaptive activity generation; publication would require coordinated capture/logging/media refactoring. |
 
 ## Preview and verification
+
+Run `node scripts/verify.mjs` for the collection checks. See [VERIFYING.md](VERIFYING.md) for runtime requirements, the Storybook checks and optional source/portfolio synchronization checks.
+
 
 Serve this repository with an existing Python installation:
 
