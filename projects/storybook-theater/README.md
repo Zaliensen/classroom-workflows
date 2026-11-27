@@ -1,5 +1,7 @@
 # Accessible Storybook Generator and Theater
 
+**Status: Work in progress — actively developed prototype.** Story wording, choice quality, illustrated theater integration, accessibility validation and performance remain areas of ongoing development. This public edition is a reviewable snapshot of the project.
+
 **Creator and classroom workflow designer: Zachary Halaby.** Designed and iterated with AI coding assistance.
 
 This project explores how a learner can create a story through manageable choices, then experience those choices as a book and a coordinated story presentation. The original React application includes guided story construction, structured book generation, playback controls and experimental alternative input methods.

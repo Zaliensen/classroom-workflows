@@ -14,7 +14,7 @@ The collection demonstrates workflow design, data interpretation and technical i
 
 ## Selected implementations
 
-- [Accessible Storybook Generator and Theater](projects/storybook-theater/README.md): carry supported story choices into a structured book and synchronized playback; includes a local review mode and the recovered React application source.
+- [Accessible Storybook Generator and Theater](projects/storybook-theater/README.md) — **work in progress**: carry supported story choices into a structured book and synchronized playback; includes a local review mode and the recovered React application source.
 - [Lesson Evidence Workflow](projects/lesson-evidence-workflow/README.md): preserve first responses and distinguish access support from answer help.
 - [World Plate](projects/world-plate/README.md): follow a restaurant workflow from recipes and prices to customer service.
 - [World Food Truck](projects/world-food-truck/README.md): turn a planning activity into an ordered setup, review and delivery flow.
@@ -27,7 +27,7 @@ Nine packages provide standalone demos, one contains a React application with a 
 
 | Project | Treatment | Evidence |
 | --- | --- | --- |
-| [Accessible Storybook Generator and Theater](projects/storybook-theater/README.md) | Original-derived React source with a local review mode | Structured story choices, book composition and shared playback data; original artwork and hosted AI are excluded from the default review experience. |
+| [Accessible Storybook Generator and Theater](projects/storybook-theater/README.md) | **Work in progress** — original-derived React source with a local review mode | Structured story choices, book composition and shared playback data; original artwork and hosted AI are excluded from the default review experience. |
 | [Lesson Evidence Workflow](projects/lesson-evidence-workflow/README.md) | Reduced source-derived demo | First response versus retry; access support versus answer help; unknown observations and condition-aware comparisons. |
 | [Animal Habitats](projects/animal-habitats/README.md) | Reduced source-derived demo | Passage, vocabulary and word-building tasks with adjustable answer fields and teacher pacing. |
 | [Classroom Reading Studio](projects/classroom-reading-studio/README.md) | Reduced source-derived demo | Printed word inspection, manual scanning and explicit supported completion. |
